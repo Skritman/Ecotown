@@ -1,0 +1,29 @@
+/// @description Вставьте описание здесь
+// Вы можете записать свой код в этом редакторе
+if global.PlayButtonPlaced = 0 {
+	if global.Time = "day" {
+		image_alpha = 0.7
+	}
+	else {
+		image_alpha = 0.3
+	}
+}
+else {
+	image_alpha = 0.5
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"Deactivate_objs_before_trade",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"Deactivate_objs_before_trade",
+  "parent":{
+    "name":"Scripts",
+    "path":"folders/Scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

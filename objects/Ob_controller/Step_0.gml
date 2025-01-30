@@ -1,0 +1,43 @@
+/// @description Вставьте описание здесь
+// Вы можете записать свой код в этом редакторе
+
+
+if global.housePickedCreate == 1 {
+	alarm[1] = 5
+	global.housePickedCreate = 0
+}
+
+if global.greenHousePickedCreate == 1 {
+	alarm[2] = 5
+	global.greenHousePickedCreate = 0
+}
+
+if global.waterReserviorPickedCreate = 1 {
+	alarm[3] = 5
+	global.waterReserviorPickedCreate = 0
+}
+if global.windTurbinePickedCreate = 1 {
+	alarm[5] = 5	
+	global.windTurbinePickedCreate = 0
+}
+if global.factoryPickedCreate = 1 {
+	alarm[4] = 5
+	global.factoryPickedCreate = 0
+}
+
+if global.defeat > 0 {
+	alarm[7] = 3600
+}
+
+if global.leaveFromBasement = 1 {
+	alarm[8] = 300
+	instance_destroy(Ob_DoorSign)
+	global.leaveFromBasement = 0
+}
+if global.housePicked = 1 or global.greenHousePicked = 1 or global.waterReserviorPicked = 1
+or global.windTurbinePicked = 1 or global.factoryPicked = 1 {
+	global.buildingPicked = 1
+}
+else {
+	global.buildingPicked = 0
+}

@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"Scr_collisions_with_something_for_edits",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"Scr_collisions_with_something_for_edits",
+  "parent":{
+    "name":"Scripts",
+    "path":"folders/Scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

@@ -1,0 +1,44 @@
+{
+  "$GMTileSet":"v1",
+  "%Name":"TileSetGround",
+  "autoTileSets":[
+    {"$GMAutoTileSet":"","%Name":"autotile_1","closed_edge":false,"name":"autotile_1","resourceType":"GMAutoTileSet","resourceVersion":"2.0","tiles":[8,0,0,2,0,7,0,1,0,0,9,3,14,13,15,0,],},
+  ],
+  "macroPageTiles":{
+    "SerialiseHeight":10,
+    "SerialiseWidth":8,
+    "TileCompressedData":[
+      3,0,1,0,-3,2,2,0,3,-9,0,2,7,0,-3,8,5,0,9,0,7,0,-3,8,5,0,9,0,7,0,-3,8,2,0,9,-9,0,2,13,0,-3,14,2,0,15,
+      -24,0,
+    ],
+    "TileDataFormat":1,
+  },
+  "name":"TileSetGround",
+  "out_columns":6,
+  "out_tilehborder":2,
+  "out_tilevborder":2,
+  "parent":{
+    "name":"Tile Sets",
+    "path":"folders/Tile Sets.yy",
+  },
+  "resourceType":"GMTileSet",
+  "resourceVersion":"2.0",
+  "spriteId":{
+    "name":"Sp_ground",
+    "path":"sprites/Sp_ground/Sp_ground.yy",
+  },
+  "spriteNoExport":false,
+  "textureGroupId":{
+    "name":"Default",
+    "path":"texturegroups/Default",
+  },
+  "tileAnimationFrames":[],
+  "tileAnimationSpeed":15.0,
+  "tileHeight":32,
+  "tilehsep":0,
+  "tilevsep":0,
+  "tileWidth":32,
+  "tilexoff":48,
+  "tileyoff":64,
+  "tile_count":36,
+}

@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"Switch_Right_Button",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"Switch_Right_Button",
+  "parent":{
+    "name":"Scripts",
+    "path":"folders/Scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
