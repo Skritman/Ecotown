@@ -6,3 +6,4 @@ instance_activate_all()
 
 
 global.PlayButtonPlaced = 0
+global.MenuButOn = 0

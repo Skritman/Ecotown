@@ -12,22 +12,22 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"","%Name":"691fe6a8-4b49-4193-8373-734345055b7b","name":"691fe6a8-4b49-4193-8373-734345055b7b","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
-    {"$GMSpriteFrame":"","%Name":"995d5ca6-22f9-4618-aabf-8b2eb3a724c7","name":"995d5ca6-22f9-4618-aabf-8b2eb3a724c7","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"","%Name":"945fb1d8-8a70-461e-9367-c6e4d1aaa139","name":"945fb1d8-8a70-461e-9367-c6e4d1aaa139","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"","%Name":"3c31df92-8e53-4974-89fd-bc277e523a70","name":"3c31df92-8e53-4974-89fd-bc277e523a70","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
   "height":64,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"14aaff28-cb11-4242-ab72-6452ef91da63","blendMode":0,"displayName":"default","isLocked":false,"name":"14aaff28-cb11-4242-ab72-6452ef91da63","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"f83b2a0e-a781-4dfb-ae71-1f42534aff48","blendMode":0,"displayName":"default","isLocked":false,"name":"f83b2a0e-a781-4dfb-ae71-1f42534aff48","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"Sp_MenuButtonStart",
   "nineSlice":null,
   "origin":0,
   "parent":{
-    "name":"buttons and signs",
-    "path":"folders/Sprites/buttons and signs.yy",
+    "name":"ButtonsEng",
+    "path":"folders/Sprites/buttons and signs/ButtonsEng.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",
@@ -70,11 +70,11 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"691fe6a8-4b49-4193-8373-734345055b7b","path":"sprites/Sp_MenuButtonStart/Sp_MenuButtonStart.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"5e900d88-609d-4aa5-82c9-0e32e35341da","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"945fb1d8-8a70-461e-9367-c6e4d1aaa139","path":"sprites/Sp_MenuButtonStart/Sp_MenuButtonStart.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"0ff9c15a-13c8-4438-aa90-bb84be369c53","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"995d5ca6-22f9-4618-aabf-8b2eb3a724c7","path":"sprites/Sp_MenuButtonStart/Sp_MenuButtonStart.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"873f4321-c32b-4433-a25e-8a5e527ba7ba","IsCreationKey":false,"Key":1.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"3c31df92-8e53-4974-89fd-bc277e523a70","path":"sprites/Sp_MenuButtonStart/Sp_MenuButtonStart.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"91770269-4f68-4108-a98f-061befb436e4","IsCreationKey":false,"Key":1.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,

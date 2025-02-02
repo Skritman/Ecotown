@@ -3,22 +3,7 @@
 
 room_goto(R_menu)
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+global.SettingsOn = 0
+global.MenuButOn = 1
+global.isPauseMenu = 0
 

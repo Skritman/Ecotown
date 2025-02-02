@@ -17,6 +17,7 @@ if keyboard_check_pressed(vk_escape) {
 			Ob_GuiMenu.depth = 0
 			Ob_langsButton.depth = 0
 			global.inKeybinds = 0
+			global.SettingsOn = 1
 			instance_destroy(Ob_keybinds)
 			
 	}
@@ -25,6 +26,7 @@ if keyboard_check_pressed(vk_escape) {
 		instance_create_depth(vx + 390, vy + 440, -3400, Ob_ButtonBack)
 		instance_create_depth(vx + 700, vy + 100, -3400, Ob_ButtonKeybinds)
 		global.inKeybinds = 0
+		global.SettingsOn = 1
 		instance_destroy(Ob_keybinds)
 	}
 }

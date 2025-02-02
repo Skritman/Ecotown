@@ -117,6 +117,6 @@ global.LeftTrade = 0
 global.RightTrade = 1
 global.swapTrade = 0
 global.inKeybinds = 0
-global.create = 1
+global.cooldownLang = 0
 
 DayWithoutTrash = 0

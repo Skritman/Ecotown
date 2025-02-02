@@ -12,21 +12,22 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"","%Name":"483ce565-1238-44e2-b241-4f02b6467bc8","name":"483ce565-1238-44e2-b241-4f02b6467bc8","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"","%Name":"e7309870-5752-4989-aff0-e7a0d55f016b","name":"e7309870-5752-4989-aff0-e7a0d55f016b","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"","%Name":"f2e13777-98fa-4f10-9a93-c2e15e5778ef","name":"f2e13777-98fa-4f10-9a93-c2e15e5778ef","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
   "height":64,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"d41b2aa4-059c-4fba-ac6f-be89e594550d","blendMode":0,"displayName":"default","isLocked":false,"name":"d41b2aa4-059c-4fba-ac6f-be89e594550d","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"a14c819f-8c84-413c-a1cb-98c67c20e334","blendMode":0,"displayName":"default","isLocked":false,"name":"a14c819f-8c84-413c-a1cb-98c67c20e334","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"Sp_MenuButtonKeybinds",
   "nineSlice":null,
   "origin":0,
   "parent":{
-    "name":"buttons and signs",
-    "path":"folders/Sprites/buttons and signs.yy",
+    "name":"ButtonsEng",
+    "path":"folders/Sprites/buttons and signs/ButtonsEng.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",
@@ -49,7 +50,7 @@
     },
     "eventStubScript":null,
     "eventToFunction":{},
-    "length":1.0,
+    "length":2.0,
     "lockOrigin":false,
     "moments":{
       "$KeyframeStore<MomentsEventKeyframe>":"",
@@ -69,8 +70,11 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"483ce565-1238-44e2-b241-4f02b6467bc8","path":"sprites/Sp_MenuButtonKeybinds/Sp_MenuButtonKeybinds.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"0aa55853-e006-445c-b648-a03797d1d2fe","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"e7309870-5752-4989-aff0-e7a0d55f016b","path":"sprites/Sp_MenuButtonKeybinds/Sp_MenuButtonKeybinds.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"77c258c9-2f06-4c41-bcda-fdad61bb1f6f","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"f2e13777-98fa-4f10-9a93-c2e15e5778ef","path":"sprites/Sp_MenuButtonKeybinds/Sp_MenuButtonKeybinds.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"abbfe836-c94a-4fdc-8451-b96c8e9ae1f6","IsCreationKey":false,"Key":1.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,

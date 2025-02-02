@@ -5,9 +5,14 @@ draw_set_font(F_main)
 var vx = camera_get_view_x(view_camera[0]);
 var vy = camera_get_view_y(view_camera[0]);
 
-draw_text(vx + 1155, vy + 9, "Day: " + string(global.day))
-
-draw_text(vx + 18, vy + 9, "People: " + string(global.people))
+if global.engLang == 1 {
+	draw_text(vx + 1155, vy + 9, "Day: " + string(global.day))
+	draw_text(vx + 18, vy + 9, "People: " + string(global.people))
+}
+else {
+	draw_text(vx + 1155, vy + 9, "День: " + string(global.day))
+	draw_text(vx + 15, vy + 9, "Люди: " + string(global.people))
+}
 
 draw_sprite(Sp_iconWater, 0 ,vx + 320, vy + 12)
 draw_text(vx + 348, vy + 17, string(global.water))

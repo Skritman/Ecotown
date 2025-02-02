@@ -3,3 +3,6 @@
 
 global.engLang = 1
 global.rusLang = 0
+global.SettingsOn = 0
+global.MenuButOn = 1
+global.isPauseMenu = 0

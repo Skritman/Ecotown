@@ -4,3 +4,5 @@
 image_speed = 0
 
 global.inKeybinds = 0
+
+global.cooldownLang = 0

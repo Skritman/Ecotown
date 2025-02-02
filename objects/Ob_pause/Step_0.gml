@@ -13,6 +13,7 @@ if keyboard_check_pressed(vk_escape) and global.ShowFullscreen == 0 and global.c
 	var vy = camera_get_view_y(view_camera[0]);
 	global.pause = 1
 	global.Paused = 1
+	global.isPauseMenu = 1
 	global.canLeavePause = 1
 	global.allBuildingsDestroy = 1
 	instance_create_depth(vx + 390, vy + 140, -3400, Ob_ButtonResume)

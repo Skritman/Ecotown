@@ -31,8 +31,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"Sp_keybinds",
-    "path":"sprites/Sp_keybinds/Sp_keybinds.yy",
+    "name":"Sp_keybinds_Rus",
+    "path":"sprites/Sp_keybinds_Rus/Sp_keybinds_Rus.yy",
   },
   "spriteMaskId":null,
   "visible":true,

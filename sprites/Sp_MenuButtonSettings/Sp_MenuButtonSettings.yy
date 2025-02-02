@@ -12,22 +12,22 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"","%Name":"6546bf45-fb19-4e59-b91b-2f35513f36bf","name":"6546bf45-fb19-4e59-b91b-2f35513f36bf","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
-    {"$GMSpriteFrame":"","%Name":"23d80533-f615-41e6-abdc-35f740a8dce1","name":"23d80533-f615-41e6-abdc-35f740a8dce1","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"","%Name":"c4c210f8-3d0d-4d5b-8023-d883bebb93cf","name":"c4c210f8-3d0d-4d5b-8023-d883bebb93cf","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"","%Name":"80359fdf-537c-42c2-91d7-0db4565426ee","name":"80359fdf-537c-42c2-91d7-0db4565426ee","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
   "height":64,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"948506df-dbde-48a5-bb77-4f7948d6050f","blendMode":0,"displayName":"default","isLocked":false,"name":"948506df-dbde-48a5-bb77-4f7948d6050f","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"e1a8f4af-e4fe-45aa-bb32-b896d9d13335","blendMode":0,"displayName":"default","isLocked":false,"name":"e1a8f4af-e4fe-45aa-bb32-b896d9d13335","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"Sp_MenuButtonSettings",
   "nineSlice":null,
   "origin":0,
   "parent":{
-    "name":"buttons and signs",
-    "path":"folders/Sprites/buttons and signs.yy",
+    "name":"ButtonsEng",
+    "path":"folders/Sprites/buttons and signs/ButtonsEng.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",
@@ -70,11 +70,11 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"6546bf45-fb19-4e59-b91b-2f35513f36bf","path":"sprites/Sp_MenuButtonSettings/Sp_MenuButtonSettings.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"a76e7d40-6110-4cd7-a61e-6ae4f3bc16db","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"c4c210f8-3d0d-4d5b-8023-d883bebb93cf","path":"sprites/Sp_MenuButtonSettings/Sp_MenuButtonSettings.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"2482c70c-9a19-431d-af83-8ba309555a89","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"23d80533-f615-41e6-abdc-35f740a8dce1","path":"sprites/Sp_MenuButtonSettings/Sp_MenuButtonSettings.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"0668d23a-a2d7-46b7-be04-8338521a1368","IsCreationKey":false,"Key":1.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"80359fdf-537c-42c2-91d7-0db4565426ee","path":"sprites/Sp_MenuButtonSettings/Sp_MenuButtonSettings.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"22be9306-3a31-44b4-a32a-3e6f1aa9358e","IsCreationKey":false,"Key":1.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,

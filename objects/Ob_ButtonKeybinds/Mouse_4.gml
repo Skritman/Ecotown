@@ -12,12 +12,14 @@ if global.PlayButtonPlaced = 1 {
 		Ob_GuiMenu.depth = 1
 		Ob_langsButton.depth = 1
 		instance_destroy(Ob_ButtonKeybinds)
+		global.SettingsOn = 0
 		global.inKeybinds = 1
 }
 else if global.Paused = 1 {
 	instance_destroy(Ob_ButtonBack)
 	global.ShowFullscreen = 0
 	global.inKeybinds = 1
+	global.SettingsOn = 0
 	instance_create_depth(vx, vy, -3400, Ob_keybinds)
 	instance_create_depth(vx, vy, -3500, Object84)
 	instance_destroy(Ob_ButtonKeybinds)

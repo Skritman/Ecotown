@@ -12,22 +12,22 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"","%Name":"785aa2f3-3f5d-40a1-92b0-ad55406f8733","name":"785aa2f3-3f5d-40a1-92b0-ad55406f8733","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
-    {"$GMSpriteFrame":"","%Name":"dd79b7f3-56c4-4aab-b747-54f89f38050d","name":"dd79b7f3-56c4-4aab-b747-54f89f38050d","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"","%Name":"f76c8f4e-26f6-483a-ac0e-7baed964b979","name":"f76c8f4e-26f6-483a-ac0e-7baed964b979","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"","%Name":"98b9f277-74da-4283-88e5-6c14a1a67749","name":"98b9f277-74da-4283-88e5-6c14a1a67749","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
   "height":64,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"54b15e8e-42da-405f-80fe-4dfdcf458095","blendMode":0,"displayName":"default","isLocked":false,"name":"54b15e8e-42da-405f-80fe-4dfdcf458095","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"0157a55c-18ba-4845-bd2f-05be0c5ed1bd","blendMode":0,"displayName":"default","isLocked":false,"name":"0157a55c-18ba-4845-bd2f-05be0c5ed1bd","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"Sp_MenuButtonFullscreen",
   "nineSlice":null,
   "origin":0,
   "parent":{
-    "name":"buttons and signs",
-    "path":"folders/Sprites/buttons and signs.yy",
+    "name":"ButtonsEng",
+    "path":"folders/Sprites/buttons and signs/ButtonsEng.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",
@@ -70,11 +70,11 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"785aa2f3-3f5d-40a1-92b0-ad55406f8733","path":"sprites/Sp_MenuButtonFullscreen/Sp_MenuButtonFullscreen.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"2e63332e-65a4-4248-a8b0-1e89ff53a587","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"f76c8f4e-26f6-483a-ac0e-7baed964b979","path":"sprites/Sp_MenuButtonFullscreen/Sp_MenuButtonFullscreen.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"f70a07a3-254b-46f6-b3f3-76e7ce29585b","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"dd79b7f3-56c4-4aab-b747-54f89f38050d","path":"sprites/Sp_MenuButtonFullscreen/Sp_MenuButtonFullscreen.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"4a2909fd-72b3-4f24-ae48-9febe8f9da08","IsCreationKey":false,"Key":1.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"98b9f277-74da-4283-88e5-6c14a1a67749","path":"sprites/Sp_MenuButtonFullscreen/Sp_MenuButtonFullscreen.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"4fbea3a8-754b-4c68-a6f7-be34b50a7879","IsCreationKey":false,"Key":1.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,
