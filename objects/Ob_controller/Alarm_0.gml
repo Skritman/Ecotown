@@ -71,3 +71,8 @@ if global.Paused = 0 {
 else {
 	alarm[10] = 1
 }
+
+isNoBuildings(global.noBuildings)
+if global.noBuildings == 1 {
+	global.dayWithoutBuilds += 1	
+}

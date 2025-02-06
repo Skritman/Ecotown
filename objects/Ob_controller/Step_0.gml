@@ -41,3 +41,8 @@ or global.windTurbinePicked = 1 or global.factoryPicked = 1 {
 else {
 	global.buildingPicked = 0
 }
+if keyboard_check_pressed(ord("J")) {
+	alarm[0] = 1
+	global.Hour = 7
+	global.Minute = 0
+}

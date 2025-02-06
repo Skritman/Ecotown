@@ -119,4 +119,7 @@ global.swapTrade = 0
 global.inKeybinds = 0
 global.cooldownLang = 0
 
+global.noBuildings = 1
+global.dayWithoutBuilds = 0
+
 DayWithoutTrash = 0

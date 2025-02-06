@@ -59,6 +59,7 @@
   },
   "name":"EcoTown",
   "resources":[
+    {"id":{"name":"F_Defeat","path":"fonts/F_Defeat/F_Defeat.yy",},},
     {"id":{"name":"F_main","path":"fonts/F_main/F_main.yy",},},
     {"id":{"name":"F_mainNumbers","path":"fonts/F_mainNumbers/F_mainNumbers.yy",},},
     {"id":{"name":"F_mainNumbersForTrade","path":"fonts/F_mainNumbersForTrade/F_mainNumbersForTrade.yy",},},
@@ -178,6 +179,7 @@
     {"id":{"name":"Scr_collisions_with_something_for_edits","path":"scripts/Scr_collisions_with_something_for_edits/Scr_collisions_with_something_for_edits.yy",},},
     {"id":{"name":"Scr_dark","path":"scripts/Scr_dark/Scr_dark.yy",},},
     {"id":{"name":"Scr_delete_edit_copies","path":"scripts/Scr_delete_edit_copies/Scr_delete_edit_copies.yy",},},
+    {"id":{"name":"Scr_isNoBuildings","path":"scripts/Scr_isNoBuildings/Scr_isNoBuildings.yy",},},
     {"id":{"name":"Scr_spawn_edit_copies","path":"scripts/Scr_spawn_edit_copies/Scr_spawn_edit_copies.yy",},},
     {"id":{"name":"Switch_Right_Button","path":"scripts/Switch_Right_Button/Switch_Right_Button.yy",},},
     {"id":{"name":"Sp_backgroundBasement","path":"sprites/Sp_backgroundBasement/Sp_backgroundBasement.yy",},},
@@ -227,6 +229,7 @@
     {"id":{"name":"Sp_MenuButtonKeybinds","path":"sprites/Sp_MenuButtonKeybinds/Sp_MenuButtonKeybinds.yy",},},
     {"id":{"name":"Sp_MenuButtonMenu_Rus","path":"sprites/Sp_MenuButtonMenu_Rus/Sp_MenuButtonMenu_Rus.yy",},},
     {"id":{"name":"Sp_MenuButtonMenu","path":"sprites/Sp_MenuButtonMenu/Sp_MenuButtonMenu.yy",},},
+    {"id":{"name":"Sp_MenuButtonRestart_Rus","path":"sprites/Sp_MenuButtonRestart_Rus/Sp_MenuButtonRestart_Rus.yy",},},
     {"id":{"name":"Sp_MenuButtonRestart","path":"sprites/Sp_MenuButtonRestart/Sp_MenuButtonRestart.yy",},},
     {"id":{"name":"Sp_MenuButtonResume_Rus","path":"sprites/Sp_MenuButtonResume_Rus/Sp_MenuButtonResume_Rus.yy",},},
     {"id":{"name":"Sp_MenuButtonResume","path":"sprites/Sp_MenuButtonResume/Sp_MenuButtonResume.yy",},},

@@ -3,7 +3,7 @@
 
 draw_set_font(F_mainVersion)
 
-draw_text(x, y, "0.0.12.2 Un")
+draw_text(x, y, "0.0.13.1 Un")
 
 
 
