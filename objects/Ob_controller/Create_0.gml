@@ -121,5 +121,7 @@ global.cooldownLang = 0
 
 global.noBuildings = 1
 global.dayWithoutBuilds = 0
+randomEventNum = 0
+global.randomEvent = ""
 
 DayWithoutTrash = 0

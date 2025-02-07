@@ -76,3 +76,14 @@ isNoBuildings(global.noBuildings)
 if global.noBuildings == 1 {
 	global.dayWithoutBuilds += 1	
 }
+
+randomEventNum = irandom_range(0, 100)
+if (0 >= randomEventNum <= 14) or (44 >= randomEventNum <= 53) {
+	global.randomEvent = "Debuff event"
+}
+if (15 >= randomEventNum <= 34) or (54 >= randomEventNum <= 73) {
+	global.randomEvent = "Buff-debuff event"
+}
+if (35 >= randomEventNum <= 43) or (74 >= randomEventNum <= 100) {
+	global.randomEvent = "Buff event"
+}
