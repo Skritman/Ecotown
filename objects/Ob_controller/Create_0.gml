@@ -123,5 +123,6 @@ global.noBuildings = 1
 global.dayWithoutBuilds = 0
 randomEventNum = 0
 global.randomEvent = ""
+global.whatEvent = ""
 
 DayWithoutTrash = 0
