@@ -9,7 +9,7 @@ global.newDay4 = 0
 global.newDay5 = 0
 
 
-if global.water = 0 or global.food = 0 {
+if global.water == 0 or global.food == 0 {
 	global.defeat += 0.5	
 }
 

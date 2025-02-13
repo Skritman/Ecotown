@@ -65,6 +65,7 @@
     {"name":"Ob_controllerSwapTrade","order":10,"path":"objects/Ob_controllerSwapTrade/Ob_controllerSwapTrade.yy",},
     {"name":"Ob_DefeatController","order":2,"path":"objects/Ob_DefeatController/Ob_DefeatController.yy",},
     {"name":"Ob_DoorSign","order":10,"path":"objects/Ob_DoorSign/Ob_DoorSign.yy",},
+    {"name":"Ob_droughtEvent","order":13,"path":"objects/Ob_droughtEvent/Ob_droughtEvent.yy",},
     {"name":"Ob_EditMenuController","order":7,"path":"objects/Ob_EditMenuController/Ob_EditMenuController.yy",},
     {"name":"Ob_eventsController","order":12,"path":"objects/Ob_eventsController/Ob_eventsController.yy",},
     {"name":"Ob_factoryCopy","order":1,"path":"objects/Ob_factoryCopy/Ob_factoryCopy.yy",},

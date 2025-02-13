@@ -6,13 +6,18 @@ var vx = camera_get_view_x(view_camera[0]);
 var vy = camera_get_view_y(view_camera[0]);
 if global.defeat = 1.5 {
 	if global.water = 0 and global.food > 0 {
-		draw_text(vx + 455, vy + 130, global.watText_Defeat)
+		draw_text(vx + 455, vy + 145, global.watText_Defeat)
 	}
 	else if global.water > 0 and global.food = 0 {
-		draw_text(vx + 460, vy + 130, global.foodText_Defeat)
+		if global.engLang = 1 {
+			draw_text(vx + 418, vy + 165, global.foodText_Defeat)
+		}
+		else {
+			draw_text(vx + 405, vy + 145, global.foodText_Defeat)
+		}
 	}
 	else {
-		draw_text(vx + 415, vy + 130, global.watAndFoodText_Defeat)
+		draw_text(vx + 415, vy + 145, global.watAndFoodText_Defeat)
 	}
 }
 else if global.dayWithoutBuilds == 3 {

@@ -88,6 +88,7 @@
     {"id":{"name":"Ob_controllerSwapTrade","path":"objects/Ob_controllerSwapTrade/Ob_controllerSwapTrade.yy",},},
     {"id":{"name":"Ob_DefeatController","path":"objects/Ob_DefeatController/Ob_DefeatController.yy",},},
     {"id":{"name":"Ob_DoorSign","path":"objects/Ob_DoorSign/Ob_DoorSign.yy",},},
+    {"id":{"name":"Ob_droughtEvent","path":"objects/Ob_droughtEvent/Ob_droughtEvent.yy",},},
     {"id":{"name":"Ob_EditMenuController","path":"objects/Ob_EditMenuController/Ob_EditMenuController.yy",},},
     {"id":{"name":"Ob_eventsController","path":"objects/Ob_eventsController/Ob_eventsController.yy",},},
     {"id":{"name":"Ob_factory","path":"objects/Ob_factory/Ob_factory.yy",},},

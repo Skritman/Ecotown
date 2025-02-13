@@ -83,34 +83,62 @@ else {
 }
 
 // Проигрыш без зданий
-isNoBuildings(global.noBuildings)
+global.noBuildings = isNoBuildings()
 if global.noBuildings == 1 {
 	global.dayWithoutBuilds += 1	
+}
+else {
+	global.dayWithoutBuilds = 0	
 }
 
 // Рандомные ивенты
 randomEventNum = irandom_range(0, 100)
-if (0 >= randomEventNum <= 14) or (44 >= randomEventNum <= 53) {
-	global.randomEvent = "Debuff event"
+chanceForRandomEvent = irandom_range(1, 100)
+show_message(randomEventNum)
+if chanceForRandomEvent >= irandom_range(1, 50) and chanceForRandomEvent <= irandom_range(51, 100) {
+	if (randomEventNum >= 0 and randomEventNum <= 14) or (randomEventNum >= 44 and randomEventNum <= 53) {
+		global.randomEvent = "Debuff event"
+		show_message("ДЕБАФФ ИВЕНТ")
+	}
+	if (randomEventNum >= 15 and randomEventNum <= 34) or (randomEventNum >= 54 and randomEventNum <= 73) {
+		global.randomEvent = "Buff-debuff event"
+		show_message("БАФФ-ДЕБАФ ИВЕНТ")
+	}
+	if (randomEventNum >= 35 and randomEventNum <= 43) or (randomEventNum >= 74 and randomEventNum <= 100) {
+		global.randomEvent = "Buff event"
+		show_message("БАФФ ИВЕНТ")
+	}
 }
-if (15 >= randomEventNum <= 34) or (54 >= randomEventNum <= 73) {
-	global.randomEvent = "Buff-debuff event"
-}
-if (35 >= randomEventNum <= 43) or (74 >= randomEventNum <= 100) {
-	global.randomEvent = "Buff event"
+else {
+	global.randomEvent = "none"	
+	show_message("Unluck. No event")
 }
 switch (global.randomEvent) {
-	case "Debuff event": randomEventNum = irandom_range(0, 100)
-						 if (0 >= randomEventNum <= 40) or (71 >= randomEventNum <= 100) {
-							 global.whatEvent = "Drough"
-							 global.randomEvent = "none"
+	case "Debuff event": if global.junk > 500 {	
+							 randomEventNum = irandom_range(0, 100)
+							 if (randomEventNum >= 0 and randomEventNum <= 40) or (randomEventNum >= 71 and randomEventNum <= 100) {
+								 global.whatEvent = "Drough"
+								 global.randomEvent = "none"
+								 show_message("Определили дебаф ивент")
+							 }
+							 else {
+								 global.whatEvent = "Air polution"
+								 global.randomEvent = "none"
+								 show_message("Определили дебаф ивент")
+							 }
 						 }
 						 else {
-							 global.whatEvent = "Air polution"
+							 global.whatEvent = "Drough"
 							 global.randomEvent = "none"
+							 show_message("Определили дебаф ивент")
 						 }
+						 break;
 	case "Buff-debuff event": global.whatEvent = "Flood"
 							  global.randomEvent = "none"
+							  show_message("Определили бафф-дебаф ивент")
+							  break;
 	case "Buff event": global.whatEvent = "Thunderstorm"
-					   global.randomEvent = "none"	
+					   global.randomEvent = "none"
+					   show_message("Определили бафф ивент")
+					   break;
 }
