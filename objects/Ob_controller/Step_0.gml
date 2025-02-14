@@ -58,7 +58,7 @@ var vx = camera_get_view_x(view_camera[0]);
 var vy = camera_get_view_y(view_camera[0]);
 
 switch (global.whatEvent) {
-	case "Drough": instance_create_depth(vx + 300, vy + 300, -1000000, Ob_droughtEvent)
+	case "Drough": instance_create_depth(vx + 103, vy + 35, -1000000, Ob_droughtEvent)
 				   global.whatEvent = "none"
 				   show_message("ДРАФТ ЗАСПАВНИЛСЯ")
 				   break;

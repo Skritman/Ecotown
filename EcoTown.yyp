@@ -173,6 +173,7 @@
     {"id":{"name":"Ob_wind_turbineEdit","path":"objects/Ob_wind_turbineEdit/Ob_wind_turbineEdit.yy",},},
     {"id":{"name":"Ob_x2TimeController","path":"objects/Ob_x2TimeController/Ob_x2TimeController.yy",},},
     {"id":{"name":"Object84","path":"objects/Object84/Object84.yy",},},
+    {"id":{"name":"ParticleSystem1","path":"particles/ParticleSystem1/ParticleSystem1.yy",},},
     {"id":{"name":"R_menu","path":"rooms/R_menu/R_menu.yy",},},
     {"id":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
     {"id":{"name":"Deactivate_objs_before_trade","path":"scripts/Deactivate_objs_before_trade/Deactivate_objs_before_trade.yy",},},

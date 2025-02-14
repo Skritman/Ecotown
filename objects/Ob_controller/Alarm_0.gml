@@ -92,7 +92,7 @@ else {
 }
 
 // Рандомные ивенты
-randomEventNum = irandom_range(0, 100)
+randomEventNum = irandom_range(0, 12)
 chanceForRandomEvent = irandom_range(1, 100)
 show_message(randomEventNum)
 if chanceForRandomEvent >= irandom_range(1, 50) and chanceForRandomEvent <= irandom_range(51, 100) {
