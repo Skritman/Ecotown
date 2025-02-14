@@ -5,6 +5,18 @@ draw_set_font(F_main)
 var vx = camera_get_view_x(view_camera[0]);
 var vy = camera_get_view_y(view_camera[0]);
 
+// Отрисовка эффектов для ивентов
+if global.droughtIsOn == 1 {
+	draw_set_alpha(0.2)
+	draw_rectangle_color(vx, vy, vx + camera_get_view_width(view_camera[0]), vy + camera_get_view_height(view_camera[0]), c_orange, c_yellow, c_orange, c_yellow, false)
+	draw_set_alpha(1)
+}
+if global.thunderstormIsOn == 1 {
+	draw_set_alpha(0.35)
+	draw_rectangle_color(vx, vy, vx + camera_get_view_width(view_camera[0]), vy + camera_get_view_height(view_camera[0]), c_dkgray, c_black, c_dkgray, c_black, false)
+	draw_set_alpha(1)
+}
+
 if global.engLang == 1 {
 	draw_text(vx + 1155, vy + 9, "Day: " + string(global.day))
 	draw_text(vx + 18, vy + 9, "People: " + string(global.people))
@@ -14,11 +26,11 @@ else {
 	draw_text(vx + 15, vy + 9, "Люди: " + string(global.people))
 }
 
-draw_sprite(Sp_iconWater, 0 ,vx + 320, vy + 12)
-draw_text(vx + 348, vy + 17, string(global.water))
+draw_sprite(Sp_iconWater, 0 ,vx + 320, vy + 14)
+draw_text(vx + 349, vy + 17, string(global.water))
 
-draw_sprite(Sp_iconFood, 0 ,vx + 457, vy + 12)
-draw_text(vx + 490, vy + 17, string(global.food))
+draw_sprite(Sp_iconFood, 0 ,vx + 454, vy + 12)
+draw_text(vx + 487, vy + 17, string(global.food))
 
 draw_sprite(Sp_IconTrash, 0 ,vx + 580, vy + 3)
 draw_text(vx + 617, vy + 17, string(global.junk))
@@ -26,8 +38,8 @@ draw_text(vx + 617, vy + 17, string(global.junk))
 draw_sprite(Sp_IconMaterials, 0 ,vx + 704, vy + 11)
 draw_text(vx + 741, vy + 17, string(global.materials))
 
-draw_sprite(Sp_iconEnergy, 0 ,vx + 849, vy + 12)
-draw_text(vx + 871, vy + 17, string(global.energy))
+draw_sprite(Sp_iconEnergy, 0 ,vx + 830, vy + 12)
+draw_text(vx + 851, vy + 17, string(global.energy))
 if global.Time = "day" {
 	draw_sprite(Sp_Sun, 0 ,vx + 1229, vy + 38)
 }

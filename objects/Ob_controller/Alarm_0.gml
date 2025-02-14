@@ -8,11 +8,15 @@ global.newDay2 = 1
 global.newDay3 = 1
 global.newDay4 = 1
 global.newDay5 = 1
+global.droughtIsOn = 0
+global.thunderstormIsOn = 0
 global.counterWaterMinigamePlayed = 0
 global.counterEnergyMinigamePlayed = 0
 global.HousesChanceMaterials = 0 
 global.HousesChanceMaterials = global.HousesChanceMaterials + (5 * global.numsOfH) - (50 * global.numsOfF)
-
+if dayPass < 4 {
+	dayPass ++	
+}
 // Проверяем не появлялся ли мусор два дня подряд и определяем шанс для спавна мусора
 if counterOfMaterials < 2 {
 	ChanceMaterials = irandom_range(1, 100)
@@ -69,11 +73,14 @@ switch (areaForSpawn) {
 
 areaForSpawn = 0
 
-// увеличивание шанса на спавн груды с мусором
+// увеличивание шанса на спавн груды с мусором и ивента
 if global.greatChanceMaterials < 40 {
 	global.greatChanceMaterials += 2
 }
-
+if dayPass == 4 and eventChancePlus < 10 {
+	eventChancePlus ++	
+	dayPass = 0
+}
 // убираем все нью дейс и проверяем на наличие воды и еды
 if global.Paused = 0 {
 	alarm[6] = 20
@@ -92,10 +99,18 @@ else {
 }
 
 // Рандомные ивенты
-randomEventNum = irandom_range(0, 12)
-chanceForRandomEvent = irandom_range(1, 100)
+randomEventNum = irandom_range(35, 36)
+chanceForRandomEvent = irandom_range(1, 15)
+
+// Сейв зона для игрока и его развития
+if daysWithoutEvents > 0 {
+	daysWithoutEvents --
+	chanceForRandomEvent = 9999
+}
 show_message(randomEventNum)
-if chanceForRandomEvent >= irandom_range(1, 50) and chanceForRandomEvent <= irandom_range(51, 100) {
+
+// Дичайше определяем шанс на спавн ивента, изначально он 25%. на 40 день  он становится 55%
+if chanceForRandomEvent <= (15 + eventChancePlus) or (chanceForRandomEvent >= 40 and chanceForRandomEvent <= (44 + eventChancePlus)) or (chanceForRandomEvent >= 76 and chanceForRandomEvent <= (80 + eventChancePlus)) {
 	if (randomEventNum >= 0 and randomEventNum <= 14) or (randomEventNum >= 44 and randomEventNum <= 53) {
 		global.randomEvent = "Debuff event"
 		show_message("ДЕБАФФ ИВЕНТ")
@@ -113,24 +128,26 @@ else {
 	global.randomEvent = "none"	
 	show_message("Unluck. No event")
 }
+
+// Конкретно определяем ивент и передаем это в переменные
 switch (global.randomEvent) {
 	case "Debuff event": if global.junk > 500 {	
 							 randomEventNum = irandom_range(0, 100)
 							 if (randomEventNum >= 0 and randomEventNum <= 40) or (randomEventNum >= 71 and randomEventNum <= 100) {
-								 global.whatEvent = "Drough"
+								 global.whatEvent = "Drought"
 								 global.randomEvent = "none"
-								 show_message("Определили дебаф ивент")
+								 show_message("Определили дебаф ивент drought (через шанс)")
 							 }
 							 else {
 								 global.whatEvent = "Air polution"
 								 global.randomEvent = "none"
-								 show_message("Определили дебаф ивент")
+								 show_message("Определили дебаф ивент Polution")
 							 }
 						 }
 						 else {
-							 global.whatEvent = "Drough"
+							 global.whatEvent = "Drought"
 							 global.randomEvent = "none"
-							 show_message("Определили дебаф ивент")
+							 show_message("Определили дебаф ивент drought")
 						 }
 						 break;
 	case "Buff-debuff event": global.whatEvent = "Flood"

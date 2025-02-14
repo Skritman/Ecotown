@@ -3,5 +3,3 @@
 global.x2timeIndex = 0
 
 alarm[0] = 10
-
-

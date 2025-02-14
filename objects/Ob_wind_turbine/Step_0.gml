@@ -3,14 +3,25 @@
 numsOfWT2 = global.numsOfWT
 
 if global.newDay4 = 1 {
-	while(numsOfWT2 > 0) {
-		numsOfWT2 --
-		if global.energy = 0 {
-			global.energy += 25
+	while(numsOfWT2 >= 0) {
+		if global.energy == 0 {
+			if global.thunderstormIsOn == 1 {
+				global.energy += 25 + (25 * 0.15)
+			}
+			else {
+				global.energy += 25
+			}
+			
 		}
 		else {
-			global.energy += 50 
+			if global.thunderstormIsOn == 1 {
+				global.energy += 50 + (50 * 0.15)
+			}
+			else {
+				global.energy += 50
+			}
 		}
+		numsOfWT2 --
 	}
 	numsOfWT2 = global.numsOfWT
 	global.newDay4 = 0

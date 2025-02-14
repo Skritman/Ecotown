@@ -2,7 +2,7 @@
 // Вы можете записать свой код в этом редакторе
 var vx = camera_get_view_x(view_camera[0]);
 var vy = camera_get_view_y(view_camera[0]);
-if global.counterWaterMinigamePlayed < 2 {
+if global.counterWaterMinigamePlayed < 2 and global.droughtIsOn == 0 {
 	instance_deactivate_all(true)
 
 	instance_activate_object(Ob_WaterMinigameBackground)

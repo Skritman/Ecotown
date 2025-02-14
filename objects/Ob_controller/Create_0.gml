@@ -10,10 +10,10 @@ global.newDay4 = 0
 global.newDay5 = 0
 
 global.junk = 0
-global.water = 1000000
-global.food = 1000000
-global.energy = 10000000
-global.materials = 100
+global.water = 1000
+global.food = 10000
+global.energy = 10000
+global.materials = 1000
 global.numsOfGH = 0
 global.numsOfH = 0
 global.numsOfF = 0
@@ -124,5 +124,10 @@ global.dayWithoutBuilds = 0
 randomEventNum = 0
 global.randomEvent = ""
 global.whatEvent = ""
+eventChancePlus = 0
+dayPass = 0
+global.droughtIsOn = 0
+global.thunderstormIsOn = 0
+daysWithoutEvents = 5
 
 DayWithoutTrash = 0
