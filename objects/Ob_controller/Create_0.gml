@@ -128,6 +128,8 @@ eventChancePlus = 0
 dayPass = 0
 global.droughtIsOn = 0
 global.thunderstormIsOn = 0
+global.floodIsOn = 0
+global.airPolIsOn = 0
 daysWithoutEvents = 5
 
 DayWithoutTrash = 0

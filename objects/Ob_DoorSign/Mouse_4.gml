@@ -6,7 +6,12 @@ if global.cooldownDoor = 0 and global.cooldownBasement = 0 {
 	global.EnergyMinigameStop = 1
 	global.StartPerehodFromTheBasement = 1
 	image_index = 0
-	global.energy += 5 * global.Lamps_On
+	if global.airPolIsOn == 1 {
+		global.energy += 4 * global.Lamps_On
+	}
+	else {
+		global.energy += 5 * global.Lamps_On		
+	}
 	global.Lamps_On = 0
 	global.Lamp_1 = 0
 	global.Lamp_1 = 0

@@ -6,10 +6,20 @@ if global.newDay5 = 1 {
 	while(numsOfWR2 > 0) {
 		numsOfWR2 --
 		if global.energy = 0 {
-			global.water += 25
+			if global.airPolIsOn == 0 {
+					global.water += 25					
+			}
+			else {
+				global.water += 15
+			}
 		}
 		else {
-			global.water += 50 
+			if global.airPolIsOn == 0 {
+				global.water += 50					
+			}
+			else {
+				global.water += 30
+			} 
 		}
 	}
 	numsOfWR = global.numsOfWR

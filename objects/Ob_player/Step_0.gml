@@ -16,6 +16,10 @@ if Hspd != 0 or Vspd != 0 {
 	var dir = point_direction(0, 0, Hspd, Vspd)
 	var AddX = lengthdir_x(spd, dir)
 	var AddY = lengthdir_y(spd, dir)
+	if global.airPolIsOn == 1 {
+		AddX -= round(AddX / 2)
+		AddY -= round(AddY / 2)
+	}
 	x += AddX
 	if global.EnterInTheBasement = 0 {
 		y += AddY

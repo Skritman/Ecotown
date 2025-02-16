@@ -5,8 +5,14 @@ var vx = camera_get_view_x(view_camera[0]);
 var vy = camera_get_view_y(view_camera[0]);
 
 if global.StopWaterMinigame = 0 {
-	image_xscale -= 0.008 + (0.001 * global.counterWaterCreated)
-	image_yscale -= 0.008 + (0.001 * global.counterWaterCreated)
+	if global.thunderstormIsOn == 1 {
+		image_xscale -= 0.011 + (0.0015 * global.counterWaterCreated)
+		image_yscale -= 0.011 + (0.0015 * global.counterWaterCreated)
+	} 
+	else {
+		image_xscale -= 0.008 + (0.001 * global.counterWaterCreated)
+		image_yscale -= 0.008 + (0.001 * global.counterWaterCreated)
+	}
 }
 else {
 	image_xscale -= 0.02

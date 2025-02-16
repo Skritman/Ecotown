@@ -9,7 +9,12 @@ if global.newDay3 = 1 and global.junk > 0 and global.energy > 0 {
 	else {
 		junkForRecycling = 400
 	}
- 	materials_ = irandom_range((junkForRecycling / 100 * 15), (junkForRecycling / 100 * 30))
+	if global.airPolIsOn == 0 {
+		materials_ = irandom_range((junkForRecycling / 100 * 15), (junkForRecycling / 100 * 30))
+	}
+ 	else {
+		materials_ = irandom_range((junkForRecycling / 100 * 8), (junkForRecycling / 100 * 15))
+	}
 	if materials_ mod 10 <= 4 {
 		a = materials_ mod 10
 		materials_ 	-= a

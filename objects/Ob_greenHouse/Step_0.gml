@@ -9,10 +9,21 @@ if global.newDay1 = 1 {
 			numsOfGH2 --
 			global.water -= 25
 			if global.energy = 0 {
-				global.food += 25
+				if global.airPolIsOn == 0 {
+					global.food += 25					
+				}
+				else {
+					global.food += 15
+				}
+
 			}
 			else {
-				global.food += 50
+				if global.airPolIsOn == 0 {
+					global.food += 50					
+				}
+				else {
+					global.food += 30
+				}
 			}
 		}
 	}

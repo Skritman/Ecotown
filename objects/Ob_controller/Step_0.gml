@@ -44,8 +44,10 @@ else {
 
 // Скип дня
 if keyboard_check_pressed(ord("J")) {
-	global.Hour = 6
-	global.Minute = 40
+	global.Hour = 7
+	global.Minute = 00
+	alarm[0] = 1
+	alarm[6] = 1
 }
 
 // Появление рандом ивентов
@@ -54,8 +56,8 @@ var vx = camera_get_view_x(view_camera[0]);
 var vy = camera_get_view_y(view_camera[0]);
 
 if keyboard_check_pressed(ord("K")) {
-	instance_create_depth(vx + 103, vy + 35, -1000000, Ob_thunderstormEvent)
-	global.thunderstormIsOn = 1
+	instance_create_depth(vx + 103, vy + 35, -1000000, Ob_airPollutionEvent)
+	global.airPolIsOn = 1
 }
 
 switch (global.whatEvent) {
@@ -67,4 +69,12 @@ switch (global.whatEvent) {
 				   global.whatEvent = "none"
 				   show_message("ФАНДЕР ЗАСПАВНИЛСЯ")
 				   break;
+	case "Flood": instance_create_depth(vx + 103, vy + 35, -1000000, Ob_floodEvent)
+				  global.whatEvent = "none"
+				  show_message("Флуд ЗАСПАВНИЛСЯ")
+				  break;
+	case "Air polution": instance_create_depth(vx + 103, vy + 35, -1000000, Ob_airPollutionEvent)
+				  global.whatEvent = "none"
+				  show_message("ЭИР ЗАСПАВНИЛСЯ")
+				  break;
 }

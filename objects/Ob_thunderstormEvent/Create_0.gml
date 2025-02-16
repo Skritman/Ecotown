@@ -5,5 +5,5 @@ depth = -100000
 image_xscale = 2.5
 image_yscale = 2.5
 global.thunderstormIsOn = 1
-global.AddWater = (global.water div 100 * 15)
+global.AddWater = (global.water div 100 * 25)
 Ob_eventsController.alarm[2] = 60

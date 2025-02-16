@@ -92,6 +92,26 @@
     {"$GMSpriteFrame":"","%Name":"3352a6c6-fb52-434d-8112-2027b202673c","name":"3352a6c6-fb52-434d-8112-2027b202673c","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
     {"$GMSpriteFrame":"","%Name":"ea938064-e127-4340-9a86-c997516a335a","name":"ea938064-e127-4340-9a86-c997516a335a","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
     {"$GMSpriteFrame":"","%Name":"8b247b94-c2ad-436f-a565-a693b98faada","name":"8b247b94-c2ad-436f-a565-a693b98faada","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"","%Name":"641f9102-1cef-4771-817a-1b1e2a2601d8","name":"641f9102-1cef-4771-817a-1b1e2a2601d8","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"","%Name":"b2c09ab9-a5b2-4633-a243-19313cea03ac","name":"b2c09ab9-a5b2-4633-a243-19313cea03ac","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"","%Name":"9e6341c6-2557-404f-bf12-36082372473b","name":"9e6341c6-2557-404f-bf12-36082372473b","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"","%Name":"a93d3231-28bc-4f74-a70f-bdcf0fc282c4","name":"a93d3231-28bc-4f74-a70f-bdcf0fc282c4","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"","%Name":"3b1bc9f8-9e4c-43d9-84e0-ca907ac637df","name":"3b1bc9f8-9e4c-43d9-84e0-ca907ac637df","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"","%Name":"0040fb38-b9df-4f84-987b-be0bdd1def9a","name":"0040fb38-b9df-4f84-987b-be0bdd1def9a","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"","%Name":"7e4be43f-cd48-4765-9b63-947701518071","name":"7e4be43f-cd48-4765-9b63-947701518071","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"","%Name":"2f50bd1b-6d48-485e-903f-d55b68c0bf4b","name":"2f50bd1b-6d48-485e-903f-d55b68c0bf4b","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"","%Name":"4964f59c-ac85-49bf-87cc-3ea9a3cbe469","name":"4964f59c-ac85-49bf-87cc-3ea9a3cbe469","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"","%Name":"08b08116-74c5-4e3f-b9e4-2b4a6036ed55","name":"08b08116-74c5-4e3f-b9e4-2b4a6036ed55","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"","%Name":"86367c32-87b6-46d0-b109-7c7991a69a4f","name":"86367c32-87b6-46d0-b109-7c7991a69a4f","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"","%Name":"d7aa7786-32cd-4671-ae0d-30b0297008cc","name":"d7aa7786-32cd-4671-ae0d-30b0297008cc","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"","%Name":"6ca7c12e-8dbe-4793-ab20-62cbdad90ea8","name":"6ca7c12e-8dbe-4793-ab20-62cbdad90ea8","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"","%Name":"7ff53fe9-2e19-47d8-aed4-dc8359aab32c","name":"7ff53fe9-2e19-47d8-aed4-dc8359aab32c","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"","%Name":"a44563e7-904b-41f1-99e1-a9b6470f6b77","name":"a44563e7-904b-41f1-99e1-a9b6470f6b77","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"","%Name":"6e064378-c215-474c-9c5c-ce5a7fb7b896","name":"6e064378-c215-474c-9c5c-ce5a7fb7b896","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"","%Name":"279a566f-ce49-42ac-aaa4-6db77bcd25ad","name":"279a566f-ce49-42ac-aaa4-6db77bcd25ad","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"","%Name":"46348d4d-45b6-44f4-be5d-84fda35a132a","name":"46348d4d-45b6-44f4-be5d-84fda35a132a","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"","%Name":"22dd2e1f-3d73-4f0f-bce2-c6e2391c2638","name":"22dd2e1f-3d73-4f0f-bce2-c6e2391c2638","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"","%Name":"3bb7fce1-4cf0-40fd-90ea-5215e969e325","name":"3bb7fce1-4cf0-40fd-90ea-5215e969e325","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
@@ -128,7 +148,7 @@
     },
     "eventStubScript":null,
     "eventToFunction":{},
-    "length":80.0,
+    "length":100.0,
     "lockOrigin":false,
     "moments":{
       "$KeyframeStore<MomentsEventKeyframe>":"",
@@ -387,6 +407,66 @@
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
                 "0":{"$SpriteFrameKeyframe":"","Id":{"name":"8b247b94-c2ad-436f-a565-a693b98faada","path":"sprites/Sp_airPollution/Sp_airPollution.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
               },"Disabled":false,"id":"28428d7f-5b08-4881-8a58-81fef59f8e48","IsCreationKey":false,"Key":79.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"641f9102-1cef-4771-817a-1b1e2a2601d8","path":"sprites/Sp_airPollution/Sp_airPollution.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"1be48935-d7cb-452c-ab5b-d25025fdc397","IsCreationKey":false,"Key":80.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"b2c09ab9-a5b2-4633-a243-19313cea03ac","path":"sprites/Sp_airPollution/Sp_airPollution.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"20d12258-07d8-4a2b-9713-06268899eab3","IsCreationKey":false,"Key":81.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"9e6341c6-2557-404f-bf12-36082372473b","path":"sprites/Sp_airPollution/Sp_airPollution.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"d3412c00-6dc6-4665-85dd-cd493894fd04","IsCreationKey":false,"Key":82.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"a93d3231-28bc-4f74-a70f-bdcf0fc282c4","path":"sprites/Sp_airPollution/Sp_airPollution.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"21faa09e-5f66-400a-98b4-4e1cb3c5e7b1","IsCreationKey":false,"Key":83.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"3b1bc9f8-9e4c-43d9-84e0-ca907ac637df","path":"sprites/Sp_airPollution/Sp_airPollution.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"303349c7-1c8e-4bd1-bafd-b5116f3e7c91","IsCreationKey":false,"Key":84.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"0040fb38-b9df-4f84-987b-be0bdd1def9a","path":"sprites/Sp_airPollution/Sp_airPollution.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"1452bff7-94e3-4676-8a75-e8a7b86a350c","IsCreationKey":false,"Key":85.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"7e4be43f-cd48-4765-9b63-947701518071","path":"sprites/Sp_airPollution/Sp_airPollution.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"8f4c9cac-4938-4fa3-bd3c-7205dad5cbac","IsCreationKey":false,"Key":86.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"2f50bd1b-6d48-485e-903f-d55b68c0bf4b","path":"sprites/Sp_airPollution/Sp_airPollution.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"3de61dca-e69b-4331-9185-3eaa72380826","IsCreationKey":false,"Key":87.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"4964f59c-ac85-49bf-87cc-3ea9a3cbe469","path":"sprites/Sp_airPollution/Sp_airPollution.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"dce05c40-57e7-4611-af78-90314800d394","IsCreationKey":false,"Key":88.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"08b08116-74c5-4e3f-b9e4-2b4a6036ed55","path":"sprites/Sp_airPollution/Sp_airPollution.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"91094d02-75f2-4eb0-873f-0fcbba02d557","IsCreationKey":false,"Key":89.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"86367c32-87b6-46d0-b109-7c7991a69a4f","path":"sprites/Sp_airPollution/Sp_airPollution.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"d915f795-85ff-48d8-ab05-86f2988f3f7d","IsCreationKey":false,"Key":90.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"d7aa7786-32cd-4671-ae0d-30b0297008cc","path":"sprites/Sp_airPollution/Sp_airPollution.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"8e1bf717-7757-426b-8025-b1245b4b7bc0","IsCreationKey":false,"Key":91.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"6ca7c12e-8dbe-4793-ab20-62cbdad90ea8","path":"sprites/Sp_airPollution/Sp_airPollution.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"b8d03065-0fe7-4cd7-865b-cdee82c1ae01","IsCreationKey":false,"Key":92.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"7ff53fe9-2e19-47d8-aed4-dc8359aab32c","path":"sprites/Sp_airPollution/Sp_airPollution.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"7626423b-d1c7-44f8-abb8-5c3a65f3c78c","IsCreationKey":false,"Key":93.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"a44563e7-904b-41f1-99e1-a9b6470f6b77","path":"sprites/Sp_airPollution/Sp_airPollution.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"35486994-1592-4fea-a2a3-a813cfe2531f","IsCreationKey":false,"Key":94.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"6e064378-c215-474c-9c5c-ce5a7fb7b896","path":"sprites/Sp_airPollution/Sp_airPollution.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"30d43cfc-50d8-4bd6-9b02-47e78783e6a7","IsCreationKey":false,"Key":95.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"279a566f-ce49-42ac-aaa4-6db77bcd25ad","path":"sprites/Sp_airPollution/Sp_airPollution.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"ecd55d1c-5a8b-4cb4-80bf-5bff7cac0127","IsCreationKey":false,"Key":96.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"46348d4d-45b6-44f4-be5d-84fda35a132a","path":"sprites/Sp_airPollution/Sp_airPollution.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"92148414-87aa-44b7-8ab5-5b00798d19ef","IsCreationKey":false,"Key":97.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"22dd2e1f-3d73-4f0f-bce2-c6e2391c2638","path":"sprites/Sp_airPollution/Sp_airPollution.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"0e580750-ad81-4bc1-87b4-1ae6f86e1a1b","IsCreationKey":false,"Key":98.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"3bb7fce1-4cf0-40fd-90ea-5215e969e325","path":"sprites/Sp_airPollution/Sp_airPollution.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"ed4b9ce6-5770-4690-8d90-0d48741ed9fc","IsCreationKey":false,"Key":99.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,

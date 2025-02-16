@@ -3,22 +3,41 @@
 numsOfWT2 = global.numsOfWT
 
 if global.newDay4 = 1 {
-	while(numsOfWT2 >= 0) {
-		if global.energy == 0 {
-			if global.thunderstormIsOn == 1 {
-				global.energy += 25 + (25 * 0.15)
+	while(numsOfWT2 > 0) {
+		if global.thunderstormIsOn == 0 {
+			if global.energy == 0 {
+				if global.airPolIsOn == 0 {
+					global.energy += 25					
+				}
+				else {
+					global.energy += 15
+				}
 			}
 			else {
-				global.energy += 25
-			}
-			
+					if global.airPolIsOn == 0 {
+						global.energy += 50					
+					}
+					else {
+						global.energy += 30
+					}
+				}
 		}
 		else {
-			if global.thunderstormIsOn == 1 {
-				global.energy += 50 + (50 * 0.15)
+			if global.energy == 0 {
+				if global.airPolIsOn == 0 {
+					global.energy += 25 + round(25 * 0.25)					
+				}
+				else {
+					global.energy += 15 + round(15 * 0.25)
+				}
 			}
 			else {
-				global.energy += 50
+				if global.airPolIsOn == 0 {
+					global.energy += 50 + round(50 * 0.25)				
+				}
+				else {
+					global.energy += 30 + round(30 * 0.25)
+				}
 			}
 		}
 		numsOfWT2 --

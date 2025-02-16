@@ -10,6 +10,8 @@ global.newDay4 = 1
 global.newDay5 = 1
 global.droughtIsOn = 0
 global.thunderstormIsOn = 0
+global.floodIsOn = 0
+global.airPolIsOn = 0
 global.counterWaterMinigamePlayed = 0
 global.counterEnergyMinigamePlayed = 0
 global.HousesChanceMaterials = 0 
@@ -99,8 +101,8 @@ else {
 }
 
 // Рандомные ивенты
-randomEventNum = irandom_range(35, 36)
-chanceForRandomEvent = irandom_range(1, 15)
+randomEventNum = irandom_range(0, 100)
+chanceForRandomEvent = irandom_range(1, 100)
 
 // Сейв зона для игрока и его развития
 if daysWithoutEvents > 0 {
@@ -132,7 +134,7 @@ else {
 // Конкретно определяем ивент и передаем это в переменные
 switch (global.randomEvent) {
 	case "Debuff event": if global.junk > 500 {	
-							 randomEventNum = irandom_range(0, 100)
+							 randomEventNum = irandom_range(50, 52)
 							 if (randomEventNum >= 0 and randomEventNum <= 40) or (randomEventNum >= 71 and randomEventNum <= 100) {
 								 global.whatEvent = "Drought"
 								 global.randomEvent = "none"
