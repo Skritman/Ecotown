@@ -124,8 +124,8 @@
   "nineSlice":null,
   "origin":0,
   "parent":{
-    "name":"Events",
-    "path":"folders/Sprites/Events.yy",
+    "name":"Eng",
+    "path":"folders/Sprites/Events/Eng.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

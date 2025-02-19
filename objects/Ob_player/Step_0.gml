@@ -30,7 +30,11 @@ if isMoving {
 	if global.EnterInTheBasement = 0 {
 		switch (dir) {
 			case 0: sprite_index = Sp_playerRunRight break;
+			case 45: sprite_index = Sp_playerRunRight_up break;
+			case 135: sprite_index = Sp_playerRunLeft_up break;
 			case 180: sprite_index = Sp_playerRunLeft break;
+			case 225: sprite_index = Sp_playerRunLeft_down break;
+			case 315: sprite_index = Sp_playerRunRight_down break;
 			case 90: if global.EnterInTheBasement = 0 {
 				sprite_index = Sp_playerRunUp break;
 			}

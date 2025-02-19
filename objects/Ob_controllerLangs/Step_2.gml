@@ -2,7 +2,6 @@
 // Вы можете записать свой код в этом редакторе
 
 if global.engLang == 1 {
-	Ob_langsButton.image_index = 0
 	if global.MenuButOn == 1 {
 		Ob_ButtonExit.sprite_index = Sp_MenuButtonExit
 		Ob_ButtonSettings.sprite_index = Sp_MenuButtonSettings
@@ -31,7 +30,6 @@ if global.engLang == 1 {
 	}
 }
 else if global.rusLang == 1 {
-	Ob_langsButton.image_index = 1
 	if global.MenuButOn == 1 {
 		Ob_ButtonExit.sprite_index = Sp_MenuButtonExit_Rus
 		Ob_ButtonSettings.sprite_index = Sp_MenuButtonSettings_Rus

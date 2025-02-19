@@ -2,7 +2,7 @@
 // https://help.yoyogames.com/hc/en-us/articles/360005277377 for more information
 function collision_wall_perfect(object, spd){
 	if place_meeting(x + spd, y, object) {
-		x -= spd	
+		x -= spd
 	}
 	if place_meeting(x - spd + 0.05, y, object) {
 		x += spd	
@@ -12,5 +12,6 @@ function collision_wall_perfect(object, spd){
 	} 
 	if place_meeting(x + spd, y - spd + 0.05, object) {
 		y += spd	
+
 	}
 }

@@ -15,7 +15,8 @@ if keyboard_check_pressed(vk_escape) {
 			instance_create_depth(vx + 424, vy + 48, -1, Ob_NameOfGame)
 			instance_destroy(Ob_PauseBackground)
 			Ob_GuiMenu.depth = 0
-			Ob_langsButton.depth = 0
+			Ob_langEngButton.depth = 0
+			Ob_langRusButton.depth = 0
 			global.inKeybinds = 0
 			global.SettingsOn = 1
 			instance_destroy(Ob_keybinds)

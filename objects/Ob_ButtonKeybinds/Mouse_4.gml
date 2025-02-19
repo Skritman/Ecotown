@@ -10,7 +10,8 @@ if global.PlayButtonPlaced = 1 {
 		instance_create_depth(vx, vy, -1, Ob_keybinds)
 		instance_create_depth(vx, vy, 0, Ob_PauseBackground)
 		Ob_GuiMenu.depth = 1
-		Ob_langsButton.depth = 1
+		Ob_langEngButton.depth = 1
+		Ob_langRusButton.depth = 1
 		instance_destroy(Ob_ButtonKeybinds)
 		global.SettingsOn = 0
 		global.inKeybinds = 1

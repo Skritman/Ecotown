@@ -9,3 +9,7 @@ global.AddWater = (global.water div 100 * 20)
 global.lossOfFood = (global.food div 100 * 15)
 Ob_eventsController.alarm[2] = 60
 Ob_eventsController.alarm[1] = 55
+
+if global.rusLang == 1 {
+	sprite_index = Sp_flood_Rus
+}

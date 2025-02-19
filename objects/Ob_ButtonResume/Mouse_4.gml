@@ -7,10 +7,6 @@ if global.canLeavePause == 1 {
 	instance_destroy(Ob_ButtonMenu)
 	instance_destroy(Ob_PauseBackground)
 	instance_destroy(Ob_ButtonSettings)
-	if instance_number(Ob_langDarker) > 0 {
-		instance_destroy(Ob_langDarker)
-	}
-	instance_destroy(Ob_langDarker)
 	instance_destroy()
 	
 	Ob_controller.alarm[11] = 3

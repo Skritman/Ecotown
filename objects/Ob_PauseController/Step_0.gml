@@ -14,7 +14,8 @@ if global.pause = 1 and global.ShowFullscreen = 0 {
 	instance_activate_object(Ob_PauseBackground)
 	instance_activate_object(Ob_timeControllerNight)
 	instance_activate_object(Ob_controller)
-	instance_activate_object(Ob_langsButton)
+	instance_activate_object(Ob_langEngButton)
+	instance_activate_object(Ob_langRusButton)
 	instance_activate_object(Ob_controllerLangs)
 	instance_activate_object(Ob_langDarker)
 }

@@ -10,10 +10,10 @@ global.newDay4 = 0
 global.newDay5 = 0
 
 global.junk = 0
-global.water = 1000
+global.water = 10000
 global.food = 10000
 global.energy = 10000
-global.materials = 1000
+global.materials = 10000
 global.numsOfGH = 0
 global.numsOfH = 0
 global.numsOfF = 0

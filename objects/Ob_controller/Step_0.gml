@@ -43,6 +43,7 @@ else {
 }
 
 // Скип дня
+
 if keyboard_check_pressed(ord("J")) {
 	global.Hour = 7
 	global.Minute = 00
@@ -63,18 +64,14 @@ if keyboard_check_pressed(ord("K")) {
 switch (global.whatEvent) {
 	case "Drought": instance_create_depth(vx + 103, vy + 35, -1000000, Ob_droughtEvent)
 				   global.whatEvent = "none"
-				   show_message("ДРАФТ ЗАСПАВНИЛСЯ")
 				   break;
 	case "Thunderstorm": instance_create_depth(vx + 103, vy + 35, -1000000, Ob_thunderstormEvent)
 				   global.whatEvent = "none"
-				   show_message("ФАНДЕР ЗАСПАВНИЛСЯ")
 				   break;
 	case "Flood": instance_create_depth(vx + 103, vy + 35, -1000000, Ob_floodEvent)
 				  global.whatEvent = "none"
-				  show_message("Флуд ЗАСПАВНИЛСЯ")
 				  break;
 	case "Air polution": instance_create_depth(vx + 103, vy + 35, -1000000, Ob_airPollutionEvent)
 				  global.whatEvent = "none"
-				  show_message("ЭИР ЗАСПАВНИЛСЯ")
 				  break;
 }
