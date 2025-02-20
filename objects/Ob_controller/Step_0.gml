@@ -43,13 +43,14 @@ else {
 }
 
 // Скип дня
-
+/*
 if keyboard_check_pressed(ord("J")) {
 	global.Hour = 7
 	global.Minute = 00
 	alarm[0] = 1
 	alarm[6] = 1
 }
+*/
 
 // Появление рандом ивентов
 

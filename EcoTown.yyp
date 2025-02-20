@@ -290,6 +290,7 @@
     {"id":{"name":"Sp_tradeButton","path":"sprites/Sp_tradeButton/Sp_tradeButton.yy",},},
     {"id":{"name":"Sp_tradeWriteButton","path":"sprites/Sp_tradeWriteButton/Sp_tradeWriteButton.yy",},},
     {"id":{"name":"Sp_tradingButton","path":"sprites/Sp_tradingButton/Sp_tradingButton.yy",},},
+    {"id":{"name":"Sp_tradingRus","path":"sprites/Sp_tradingRus/Sp_tradingRus.yy",},},
     {"id":{"name":"Sp_Trava","path":"sprites/Sp_Trava/Sp_Trava.yy",},},
     {"id":{"name":"Sp_Tree","path":"sprites/Sp_Tree/Sp_Tree.yy",},},
     {"id":{"name":"Sp_trotuar","path":"sprites/Sp_trotuar/Sp_trotuar.yy",},},

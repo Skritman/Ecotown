@@ -244,6 +244,7 @@
     {"name":"Sp_tradeButton","order":15,"path":"sprites/Sp_tradeButton/Sp_tradeButton.yy",},
     {"name":"Sp_tradeWriteButton","order":14,"path":"sprites/Sp_tradeWriteButton/Sp_tradeWriteButton.yy",},
     {"name":"Sp_tradingButton","order":11,"path":"sprites/Sp_tradingButton/Sp_tradingButton.yy",},
+    {"name":"Sp_tradingRus","order":14,"path":"sprites/Sp_tradingRus/Sp_tradingRus.yy",},
     {"name":"Sp_Trava","order":4,"path":"sprites/Sp_Trava/Sp_Trava.yy",},
     {"name":"Sp_Tree","order":5,"path":"sprites/Sp_Tree/Sp_Tree.yy",},
     {"name":"Sp_trotuar","order":2,"path":"sprites/Sp_trotuar/Sp_trotuar.yy",},

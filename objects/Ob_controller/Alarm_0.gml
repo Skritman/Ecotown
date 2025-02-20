@@ -12,12 +12,17 @@ global.droughtIsOn = 0
 global.thunderstormIsOn = 0
 global.floodIsOn = 0
 global.airPolIsOn = 0
+global.randomEvent = "none"
+global.whatEvent = "none"
 global.counterWaterMinigamePlayed = 0
 global.counterEnergyMinigamePlayed = 0
 global.HousesChanceMaterials = 0 
 global.HousesChanceMaterials = global.HousesChanceMaterials + (5 * global.numsOfH) - (50 * global.numsOfF)
 if dayPass < 4 and daysWithoutEvents == 0 {
 	dayPass ++	
+}
+if dayPass2 < 3 and daysWithoutEvents == 0 {
+	dayPass2 ++	
 }
 // Проверяем не появлялся ли мусор два дня подряд и определяем шанс для спавна мусора
 if counterOfMaterials < 2 {
@@ -104,7 +109,7 @@ else {
 if instance_exists(Ob_sandstorm) {
 	instance_destroy(Ob_sandstorm)
 }
-randomEventNum = irandom_range(0, 100)
+randomEventNum = irandom_range(1, 100)
 chanceForRandomEvent = irandom_range(1, 100)
 
 // Сейв зона для игрока и его развития
@@ -112,17 +117,16 @@ if daysWithoutEvents > 0 {
 	daysWithoutEvents --
 	chanceForRandomEvent = 9999
 }
-show_message(randomEventNum)
 
 // Дичайше определяем шанс на спавн ивента, изначально он 25%. на 40 день  он становится 55%
 if chanceForRandomEvent <= (15 + eventChancePlus) or (chanceForRandomEvent >= 40 and chanceForRandomEvent <= (44 + eventChancePlus)) or (chanceForRandomEvent >= 76 and chanceForRandomEvent <= (80 + eventChancePlus)) {
-	if (randomEventNum >= 0 and randomEventNum <= 14) or (randomEventNum >= 44 and randomEventNum <= 53) {
+	if (randomEventNum >= 1 and randomEventNum <= 10) or (randomEventNum >= 36 and randomEventNum <= 60) {
 		global.randomEvent = "Debuff event"
 	}
-	if (randomEventNum >= 15 and randomEventNum <= 34) or (randomEventNum >= 54 and randomEventNum <= 73) {
+	if (randomEventNum >= 11 and randomEventNum <= 35) or (randomEventNum >= 61 and randomEventNum <= 85) {
 		global.randomEvent = "Buff-debuff event"
 	}
-	if (randomEventNum >= 35 and randomEventNum <= 43) or (randomEventNum >= 74 and randomEventNum <= 100) {
+	if (randomEventNum >= 36 and randomEventNum <= 45) or (randomEventNum >= 86 and randomEventNum <= 100) {
 		global.randomEvent = "Buff event"
 	}
 }
@@ -132,7 +136,7 @@ else {
 
 // Конкретно определяем ивент и передаем это в переменные
 switch (global.randomEvent) {
-	case "Debuff event": if global.junk > 500 {	
+	case "Debuff event": if global.junk > 750 {	
 							 randomEventNum = irandom_range(0, 100)
 							 if (randomEventNum >= 0 and randomEventNum <= 40) or (randomEventNum >= 71 and randomEventNum <= 100) {
 								 global.whatEvent = "Drought"
@@ -153,6 +157,24 @@ switch (global.randomEvent) {
 							  break;
 	case "Buff event": global.whatEvent = "Thunderstorm"
 					   global.randomEvent = "none"
-
 					   break;
+}
+
+// Проверка на спавн ивентов и их кол-во за 3 дня
+
+
+if global.whatEvent != "none" {
+	EventsCount ++
+}
+
+if dayPass2 == 3 {
+	if EventsCount >= 2 {
+		daysWithoutEvents = 3
+		EventsCount = 0
+		dayPass2 = 0
+		}
+	else {
+		EventsCount = 0	
+		dayPass2 = 0
+	}
 }
