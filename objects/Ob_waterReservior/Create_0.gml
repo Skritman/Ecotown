@@ -6,4 +6,4 @@ global.numsOfWR ++
 
 global.waterReserviorArray[global.numsOfWR - 1] = instance_find(Ob_waterReservior, global.numsOfWR - 1)
 
-
+global.countWRPerDay ++

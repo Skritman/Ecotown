@@ -8,7 +8,7 @@ depth = -y + 40
 
 global.greenHousesArray[global.numsOfGH - 1] = instance_find(Ob_greenHouse, global.numsOfGH - 1)
 
-
+global.countGreenHousesPerDay ++
 
 
 

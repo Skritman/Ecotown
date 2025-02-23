@@ -5,7 +5,7 @@ depth = -100000
 image_xscale = 2.5
 image_yscale = 2.5
 global.thunderstormIsOn = 1
-global.AddWater = round(global.water * 0.25)
+global.AddWater = round(global.water * 0.2)
 Ob_eventsController.alarm[2] = 60
 
 if global.rusLang == 1 {

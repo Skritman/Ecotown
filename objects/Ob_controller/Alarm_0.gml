@@ -8,6 +8,11 @@ global.newDay2 = 1
 global.newDay3 = 1
 global.newDay4 = 1
 global.newDay5 = 1
+global.countHousesPerDay = 0
+global.countGreenHousesPerDay = 0
+global.countFactoriesPerDay = 0
+global.countWTPerDay = 0
+global.countWRPerDay = 0
 global.droughtIsOn = 0
 global.thunderstormIsOn = 0
 global.floodIsOn = 0
@@ -169,7 +174,7 @@ if global.whatEvent != "none" {
 
 if dayPass2 == 3 {
 	if EventsCount >= 2 {
-		daysWithoutEvents = 3
+		daysWithoutEvents = 2
 		EventsCount = 0
 		dayPass2 = 0
 		}

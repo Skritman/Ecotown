@@ -9,7 +9,7 @@ if global.factoryPicked == 1 {
 
 if mouse_check_button(mb_left) and global.factoryPicked = 1 and 
 global.materials >= 150 and global.energy >= 150 and global.people >= 300 and global.cooldownHouses = 0 and global.allBuildingsDestroy = 0 and
-collisions_with_something_for_buildings(x, y, 120, 120, 100, 100) = true and global.airPolIsOn != 1 {
+collisions_with_something_for_buildings(x, y, 120, 120, 100, 100) = true and global.airPolIsOn != 1 and global.countFactoriesPerDay < 2 {
 	instance_create_depth(x, y, 1, Ob_factory)
 	global.materials -= 150
 	global.energy -= 150
@@ -28,3 +28,5 @@ if global.allBuildingsDestroy = 1 {
 	global.factoryPicked = 0
 	global.allBuildingsDestroy = 0
 }
+
+depth = -y

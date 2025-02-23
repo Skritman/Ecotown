@@ -6,4 +6,4 @@ global.numsOfWT ++
 
 global.windTurbineArray[global.numsOfWT - 1] = instance_find(Ob_wind_turbine, global.numsOfWT - 1)
 
-
+global.countWTPerDay ++

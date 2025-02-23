@@ -42,6 +42,11 @@ else {
 	global.buildingPicked = 0
 }
 
+// Победа
+if global.people >= 1000 and global.junk <= 1000 {
+	global.win = 1
+}
+
 // Скип дня
 /*
 if keyboard_check_pressed(ord("J")) {

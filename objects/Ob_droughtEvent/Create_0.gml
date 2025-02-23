@@ -8,8 +8,8 @@ depth = -100000
 image_xscale = 2.5
 image_yscale = 2.5
 global.droughtIsOn = 1
-global.lossOfWater = round(global.water * 0.15)
-global.lossOfFood = round(global.food * 0.15)
+global.lossOfWater = round(global.water * 0.2)
+global.lossOfFood = round(global.food * 0.5)
 Ob_eventsController.alarm[0] = 60
 Ob_eventsController.alarm[1] = 55
 instance_create_depth(vx, vy, -3000, Ob_sandstorm)
