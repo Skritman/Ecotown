@@ -39,7 +39,7 @@ else {
 }
 
 // Проверка на то появится мусор
-if ChanceMaterials <= (30 + global.greatChanceMaterials + global.HousesChanceMaterials) {
+if ChanceMaterials <= (100 + global.greatChanceMaterials + global.HousesChanceMaterials) {
 	counterOfMaterials ++
 	DayWithoutTrash = 0
 	// рандомное определение секции для появления мусора
@@ -102,6 +102,7 @@ else {
 }
 
 // Проигрыш без зданий
+/*
 global.noBuildings = isNoBuildings()
 if global.noBuildings == 1 {
 	global.dayWithoutBuilds += 1	
@@ -109,18 +110,25 @@ if global.noBuildings == 1 {
 else {
 	global.dayWithoutBuilds = 0	
 }
+*/
 
 // Рандомные ивенты
 if instance_exists(Ob_sandstorm) {
 	instance_destroy(Ob_sandstorm)
 }
 randomEventNum = irandom_range(1, 100)
-chanceForRandomEvent = irandom_range(1, 100)
+chanceForRandomEvent = irandom_range(38, 39)
 
 // Сейв зона для игрока и его развития
 if daysWithoutEvents > 0 {
 	daysWithoutEvents --
 	chanceForRandomEvent = 9999
+}
+
+// 100% ивент
+if hundredPercentEvent == 1 {
+	chanceForRandomEvent = 10
+	hundredPercentEvent = 0
 }
 
 // Дичайше определяем шанс на спавн ивента, изначально он 25%. на 40 день  он становится 55%

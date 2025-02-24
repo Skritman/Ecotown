@@ -48,14 +48,19 @@ if global.people >= 1000 and global.junk <= 1000 {
 }
 
 // Скип дня
-/*
+
 if keyboard_check_pressed(ord("J")) {
 	global.Hour = 7
 	global.Minute = 00
+	global.Time = "day"
+	hundredPercentEvent = 1
+	with (Ob_timeControllerNight) {
+		AlphaNight = 0
+	}
 	alarm[0] = 1
 	alarm[6] = 1
 }
-*/
+
 
 // Появление рандом ивентов
 

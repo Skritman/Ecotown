@@ -16,7 +16,8 @@ if global.defeat = 1.5 or global.dayWithoutBuilds == 3 {
 	instance_activate_object(Ob_DefeatController)
 	instance_activate_object(Ob_PauseBackground)
 	instance_activate_object(Ob_controllerLangs)
-	instance_activate_object(Ob_langsButton)
+	instance_activate_object(Ob_langEngButton)
+	instance_activate_object(Ob_langRusButton)
 }
 
 

@@ -134,6 +134,7 @@ global.airPolIsOn = 0
 daysWithoutEvents = 5
 EventsCount = 0
 DayWithoutTrash = 0
+hundredPercentEvent = 0
 global.countHousesPerDay = 0
 global.countGreenHousesPerDay = 0
 global.countFactoriesPerDay = 0
