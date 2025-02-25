@@ -12,12 +12,12 @@ if global.droughtIsOn == 1 {
 	draw_set_alpha(1)
 }
 if global.thunderstormIsOn == 1 {
-	draw_set_alpha(0.35)
+	draw_set_alpha(0.4)
 	draw_rectangle_color(vx, vy, vx + camera_get_view_width(view_camera[0]), vy + camera_get_view_height(view_camera[0]), c_dkgray, c_black, c_dkgray, c_black, false)
 	draw_set_alpha(1)
 }
 if global.floodIsOn == 1 {
-	draw_set_alpha(0.2)
+	draw_set_alpha(0.25)
 	draw_rectangle_color(vx, vy, vx + camera_get_view_width(view_camera[0]), vy + camera_get_view_height(view_camera[0]), c_dkgray, c_gray, c_dkgray, c_gray, false)
 	draw_set_alpha(1)
 }

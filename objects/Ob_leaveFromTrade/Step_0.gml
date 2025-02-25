@@ -14,7 +14,10 @@ else if global.inTrade = 1 {
 	y = vy + 113
 }	
 	
-
+if keyboard_check_pressed(vk_escape) {
+	instance_activate_all()
+	Ob_controller.alarm[9] = 2
+}
 
 
 

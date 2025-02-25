@@ -23,3 +23,5 @@ instance_create_depth(x - 10000, y - 10000, -7000, Ob_AllSpritesDarked)
 instance_destroy(Ob_StartTrading)
 instance_create_depth(x - 10000, y - 10000, 0, Ob_StartTrading)
 global.inTrade = 0
+global.amountOfTrade = 0
+global.recieveTrade = 0

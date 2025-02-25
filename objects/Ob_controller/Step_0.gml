@@ -57,20 +57,21 @@ if keyboard_check_pressed(ord("J")) {
 	with (Ob_timeControllerNight) {
 		AlphaNight = 0
 	}
+	global.water = 150
+	global.food = 100
 	alarm[0] = 1
 	alarm[6] = 1
 }
-
+if keyboard_check_pressed(ord("K")) {
+	global.water = 100
+	global.food = 100
+}
 
 // Появление рандом ивентов
 
 var vx = camera_get_view_x(view_camera[0]);
 var vy = camera_get_view_y(view_camera[0]);
 
-if keyboard_check_pressed(ord("K")) {
-	instance_create_depth(vx + 103, vy + 35, -1000000, Ob_airPollutionEvent)
-	global.airPolIsOn = 1
-}
 
 switch (global.whatEvent) {
 	case "Drought": instance_create_depth(vx + 103, vy + 35, -1000000, Ob_droughtEvent)
