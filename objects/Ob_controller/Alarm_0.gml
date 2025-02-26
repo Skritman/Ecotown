@@ -17,6 +17,7 @@ global.droughtIsOn = 0
 global.thunderstormIsOn = 0
 global.floodIsOn = 0
 global.airPolIsOn = 0
+global.dayWithoutBuilds = 4
 global.randomEvent = "none"
 global.whatEvent = "none"
 global.counterWaterMinigamePlayed = 0

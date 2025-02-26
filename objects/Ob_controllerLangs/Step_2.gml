@@ -20,14 +20,6 @@ if global.engLang == 1 {
 	if global.inKeybinds == 1 {
 		Ob_keybinds.sprite_index = Sp_keybinds_Eng	
 	}
-	if global.defeat = 1.5 or global.dayWithoutBuilds == 3 {
-		Ob_ButtonMenu.sprite_index = Sp_MenuButtonMenu
-		Ob_ButtonRestart.sprite_index = Sp_MenuButtonRestart
-		global.watText_Defeat = "You lost because of lack of water."
-		global.foodText_Defeat = "You lost because of lack of food."
-		global.watAndFoodText_Defeat = "You lost because of lack of water and food."
-		global.buildText_Defeat = "You lost because you failed to start developing your colony in time. Don't drag it out :)"
-	}
 }
 else if global.rusLang == 1 {
 	if global.MenuButOn == 1 {
@@ -47,13 +39,5 @@ else if global.rusLang == 1 {
 	}
 	if global.inKeybinds == 1 {
 		Ob_keybinds.sprite_index = Sp_keybinds_Rus
-	}
-	if global.defeat = 1.5 or global.dayWithoutBuilds == 3 {
-		Ob_ButtonMenu.sprite_index = Sp_MenuButtonMenu_Rus
-		Ob_ButtonRestart.sprite_index = Sp_MenuButtonRestart_Rus
-		global.watText_Defeat = "Ты проиграл из за нехватки воды"
-		global.foodText_Defeat = "Ты проиграл из за нехватки еды"
-		global.watAndFoodText_Defeat = "Ты проиграл из за нехватки воды и еды"
-		global.buildText_Defeat = "Ты проиграл, потому что не смог вовремя начать развивать свою колонию. Не затягивай с этим :)"
 	}
 }

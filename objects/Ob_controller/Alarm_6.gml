@@ -12,19 +12,6 @@ global.newDay5 = 0
 if global.water == 0 or global.food == 0 {
 	global.defeat += 0.5	
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+if global.defeat == 1.5 or global.dayWithoutBuilds == 4 {
+	global.lose = 1	
+}

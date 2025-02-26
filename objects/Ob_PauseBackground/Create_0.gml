@@ -11,6 +11,6 @@ if global.PlayButtonPlaced = 0 {
 else {
 	image_alpha = 0.5
 }
-if global.win == 1 {
+if global.win == 1 or global.lose == 1 {
 	image_alpha = 1	
 }

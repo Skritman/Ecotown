@@ -57,8 +57,10 @@ if keyboard_check_pressed(ord("J")) {
 	with (Ob_timeControllerNight) {
 		AlphaNight = 0
 	}
+	/*
 	global.water = 150
 	global.food = 100
+	*/
 	alarm[0] = 1
 	alarm[6] = 1
 }

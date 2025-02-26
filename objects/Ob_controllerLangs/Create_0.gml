@@ -7,6 +7,7 @@ global.SettingsOn = 0
 global.MenuButOn = 1
 global.isPauseMenu = 0
 global.defeat = 0
+global.lose = 0
 global.win = 0
 global.WinText1 = ""
 global.WinText2 = ""

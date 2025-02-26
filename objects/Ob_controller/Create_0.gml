@@ -141,3 +141,4 @@ global.countFactoriesPerDay = 0
 global.countWTPerDay = 0
 global.countWRPerDay = 0
 global.win = 0
+global.lose = 0
