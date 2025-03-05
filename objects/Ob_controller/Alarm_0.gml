@@ -17,7 +17,6 @@ global.droughtIsOn = 0
 global.thunderstormIsOn = 0
 global.floodIsOn = 0
 global.airPolIsOn = 0
-global.dayWithoutBuilds = 4
 global.randomEvent = "none"
 global.whatEvent = "none"
 global.counterWaterMinigamePlayed = 0
@@ -40,7 +39,7 @@ else {
 }
 
 // Проверка на то появится мусор
-if ChanceMaterials <= (100 + global.greatChanceMaterials + global.HousesChanceMaterials) {
+if ChanceMaterials <= (30 + global.greatChanceMaterials + global.HousesChanceMaterials) {
 	counterOfMaterials ++
 	DayWithoutTrash = 0
 	// рандомное определение секции для появления мусора
@@ -103,7 +102,7 @@ else {
 }
 
 // Проигрыш без зданий
-/*
+
 global.noBuildings = isNoBuildings()
 if global.noBuildings == 1 {
 	global.dayWithoutBuilds += 1	
@@ -111,7 +110,6 @@ if global.noBuildings == 1 {
 else {
 	global.dayWithoutBuilds = 0	
 }
-*/
 
 // Рандомные ивенты
 if instance_exists(Ob_sandstorm) {

@@ -48,7 +48,7 @@ if global.people >= 1000 and global.junk <= 1000 {
 }
 
 // Скип дня
-
+/*
 if keyboard_check_pressed(ord("J")) {
 	global.Hour = 7
 	global.Minute = 00
@@ -57,17 +57,10 @@ if keyboard_check_pressed(ord("J")) {
 	with (Ob_timeControllerNight) {
 		AlphaNight = 0
 	}
-	/*
-	global.water = 150
-	global.food = 100
-	*/
 	alarm[0] = 1
 	alarm[6] = 1
 }
-if keyboard_check_pressed(ord("K")) {
-	global.water = 100
-	global.food = 100
-}
+*/
 
 // Появление рандом ивентов
 
