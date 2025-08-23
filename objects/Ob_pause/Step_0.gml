@@ -8,7 +8,7 @@ x = -10000
 
 y = -10000
 
-if keyboard_check_pressed(vk_escape) and global.ShowFullscreen == 0 and global.canStartPause == 1 {
+if keyboard_check_pressed(vk_escape) and global.ShowFullscreen == 0 and global.canStartPause == 1 and global.pauseLimit == 0 {
 	var vx = camera_get_view_x(view_camera[0]);
 	var vy = camera_get_view_y(view_camera[0]);
 	global.pause = 1

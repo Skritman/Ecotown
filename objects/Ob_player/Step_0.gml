@@ -81,11 +81,11 @@ for (var i = 0; i < instance_number(Ob_PileOfMaterials); i ++) {
 		break
 	}	
 }
-if global.collisionMaterialsDetected = 1 and global.MaterialsSignSpawned = 0 {
+if global.collisionMaterialsDetected == 1 and global.MaterialsSignSpawned == 0 and global.junkLimit == 1 {
 	instance_create_depth(XMaterials + 60, YMaterials - 30, -3200, Ob_MaterialsSign)	
 	global.MaterialsSignSpawned = 1
 }
-if !global.collisionMaterialsDetected and global.MaterialsSignSpawned = 1 {
+if !global.collisionMaterialsDetected and global.MaterialsSignSpawned == 1 {
 	instance_destroy(Ob_MaterialsSign)	
 	global.MaterialsSignSpawned = 0
 }
@@ -94,7 +94,7 @@ if global.MaterialsSignSpawned == 1 and global.MaterialsCanBeDestroyed == 1 {
 	global.MaterialsCanBeDestroyed = 0
 	instance_destroy(obj)
 }
-if global.PlayerInTheBasement = 1 {
+if global.PlayerInTheBasement == 1 {
 	y = vy + 627
 	global.PlayerInTheBasement = 0
 }

@@ -116,7 +116,7 @@ if instance_exists(Ob_sandstorm) {
 	instance_destroy(Ob_sandstorm)
 }
 randomEventNum = irandom_range(1, 100)
-chanceForRandomEvent = irandom_range(38, 39)
+chanceForRandomEvent = irandom_range(1, 100)
 
 // Сейв зона для игрока и его развития
 if daysWithoutEvents > 0 {

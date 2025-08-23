@@ -15,6 +15,8 @@ if keyboard_check_pressed(vk_escape) {
 		
 		instance_create_depth(vx + 384, vy + 448, 1, Ob_ButtonExit)
 		
+		instance_destroy(Ob_ButtonCompleteTutor)
+		
 		global.MenuButOn = 1
 		
 	}
@@ -34,20 +36,3 @@ if keyboard_check_pressed(vk_escape) {
 	
 	instance_destroy()	
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-

@@ -1,0 +1,12 @@
+/// @description Вставьте описание здесь
+// Вы можете записать свой код в этом редакторе
+var vx = camera_get_view_x(view_camera[0]);
+var vy = camera_get_view_y(view_camera[0]);
+
+if global.stageOfTutorial == "" {
+	global.pauseLimit = 0
+	global.minigamesLimit = 0
+	global.menuButLimit = 0
+	global.timeLimit = 0
+	global.junkLimit = 0
+}

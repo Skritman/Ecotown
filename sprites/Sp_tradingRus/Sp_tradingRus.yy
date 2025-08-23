@@ -36,8 +36,8 @@
   "nineSlice":null,
   "origin":0,
   "parent":{
-    "name":"Gui",
-    "path":"folders/Sprites/Gui.yy",
+    "name":"gui_rus",
+    "path":"folders/Sprites/Gui/gui_rus.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

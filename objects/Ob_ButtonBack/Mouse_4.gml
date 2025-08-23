@@ -15,6 +15,7 @@ if global.PlayButtonPlaced = 1 {
 	instance_create_depth(vx + 384, vy + 448, 1, Ob_ButtonExit)
 	
 	instance_destroy(Ob_ButtonKeybinds)
+	instance_destroy(Ob_ButtonCompleteTutor)
 	
 	global.MenuButOn = 1
 }

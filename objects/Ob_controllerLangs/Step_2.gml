@@ -11,6 +11,9 @@ if global.engLang == 1 {
 		Ob_ButtonBack.sprite_index = Sp_MenuButtonBack
 		Ob_ButtonFullscreen.sprite_index = Sp_MenuButtonFullscreen
 		Ob_ButtonKeybinds.sprite_index = Sp_MenuButtonKeybinds
+		if global.PlayButtonPlaced == 1 {
+			Ob_ButtonCompleteTutor.sprite_index = Sp_MenuButtonCompleteTutor_Eng	
+		}
 	}
 	if global.isPauseMenu == 1 {
 		Ob_ButtonMenu.sprite_index = Sp_MenuButtonMenu
@@ -31,6 +34,9 @@ else if global.rusLang == 1 {
 		Ob_ButtonBack.sprite_index = Sp_MenuButtonBackRus
 		Ob_ButtonFullscreen.sprite_index = Sp_MenuButtonFullscreen_Rus
 		Ob_ButtonKeybinds.sprite_index = Sp_MenuButtonKeybinds_Rus
+		if global.PlayButtonPlaced == 1 {
+			Ob_ButtonCompleteTutor.sprite_index = Sp_MenuButtonCompleteTutor_Rus	
+		}
 	}
 	if global.isPauseMenu == 1 {
 		Ob_ButtonMenu.sprite_index = Sp_MenuButtonMenu_Rus

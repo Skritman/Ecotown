@@ -1,6 +1,6 @@
 /// @description Вставьте описание здесь
 // Вы можете записать свой код в этом редакторе
-
-game_end()
-
+if global.chooseMenuSpawned == 0 {
+	game_end()
+}
 
