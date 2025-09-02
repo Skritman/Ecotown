@@ -1,13 +1,15 @@
 {
   "$GMObject":"",
-  "%Name":"Ob_touchTutorialController",
-  "eventList":[],
+  "%Name":"Ob_tutorialDark",
+  "eventList":[
+    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":3,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
+  ],
   "managed":true,
-  "name":"Ob_touchTutorialController",
+  "name":"Ob_tutorialDark",
   "overriddenProperties":[],
   "parent":{
-    "name":"controllers",
-    "path":"folders/Objects/controllers.yy",
+    "name":"gui",
+    "path":"folders/Objects/gui.yy",
   },
   "parentObjectId":null,
   "persistent":false,
@@ -27,7 +29,10 @@
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
   "solid":false,
-  "spriteId":null,
+  "spriteId":{
+    "name":"Sp_tutorialDark",
+    "path":"sprites/Sp_tutorialDark/Sp_tutorialDark.yy",
+  },
   "spriteMaskId":null,
   "visible":true,
 }

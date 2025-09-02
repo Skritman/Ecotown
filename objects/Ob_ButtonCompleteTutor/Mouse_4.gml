@@ -11,6 +11,6 @@ global.pauseLimit = 1
 global.minigamesLimit = 1
 global.menuButLimit = 1
 global.timeLimit = 1
-global.stageOfTutorial = "1 stage"
+global.stageOfTutorial = 1
 global.junkLimit = 1
 room_goto(Room1)

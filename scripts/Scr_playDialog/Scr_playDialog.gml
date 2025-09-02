@@ -3,7 +3,6 @@
 function playDialog(_text, f_dialog, disp_txt_len = 0, _x, _y, _OffsetCount, _tX, _tY, sTablet, delay, newImInd, lastImIndex){
 	text = _text // Текст диалога
 	display_text_length = disp_txt_len
-	var textShown = 0
 	text_length = string_length(text)
 	imIndex = lastImIndex
 	

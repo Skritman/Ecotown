@@ -3,7 +3,7 @@
 var vx = camera_get_view_x(view_camera[0]);
 var vy = camera_get_view_y(view_camera[0]);
 
-if global.stageOfTutorial == "" {
+if global.stageOfTutorial == 0 {
 	global.pauseLimit = 0
 	global.minigamesLimit = 0
 	global.menuButLimit = 0
