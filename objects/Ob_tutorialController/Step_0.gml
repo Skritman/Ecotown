@@ -3,10 +3,11 @@
 var vx = camera_get_view_x(view_camera[0]);
 var vy = camera_get_view_y(view_camera[0]);
 
-if global.stageOfTutorial == 0 {
+if global.stageOfTutorial == 3 {
 	global.pauseLimit = 0
 	global.minigamesLimit = 0
 	global.menuButLimit = 0
+	global.pickHousesLimit = 0
 	global.timeLimit = 0
 	global.junkLimit = 0
 }

@@ -7,9 +7,14 @@ if global.counterEnergyMinigamePlayed < 2 and global.cooldownBasement = 0 {
 	global.cooldownDoor = 1
 	global.EnterInTheBasement2 = 1
 	global.StartPerehod = 1
+	if global.isEnergyTutorGone == 0 {
+			Ob_tutorialController.alarm[4] = 100
+	}
 	instance_deactivate_all(true)
 	instance_activate_object(Ob_timeControllerNight)
 	instance_activate_object(Ob_PerehodikController)
+	instance_activate_object(Ob_tutorialController)
+	instance_activate_object(Ob_textTutorialController)
 	instance_activate_object(Ob_PerehodBlin)
 	instance_activate_object(Ob_Trava)
 	instance_activate_object(Ob_Tree)

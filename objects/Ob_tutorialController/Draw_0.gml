@@ -20,7 +20,9 @@ switch (global.stageOfTutorial) {
 							"Дальше идет теплица, она&Nпроизводит по 50 еды, но&Nпотребляет 25 воды каждый день. Поставить ее можно&Nпри наличии 1&O00 человек в&Nгороде", 
 							"Завод по переработке мусорапроизводит 15-30% стройматериалов от количества переработанного мусора, и перерабатывает до 400 мусора за&Nдень, но потребляет по 20&Nэнергии за каждый дом в&Nгороде", "Поставить его можно лишь&Nпри наличии 300 человек в&Nгороде", 
 							"Водонапорная башня производит по 50 единиц воды&Nкаждый день. Поставить ее&Nможно при наличии 200 человек в городе", "Ветряной генератор произво&Nдит по 50 единиц электри&Nчества каждый день.&NПоставить его можно также&Nпри наличии 200 человек в&Nгороде", 
-							"При нажатии этой кнопки вы перейдете в меню рынка", "После постановки первой&Nпостройки при нажатии&Nклавиши «X» вы перейдете в режим редактирования"]
+							"При нажатии этой кнопки вы перейдете в меню рынка", "После постановки первой&Nпостройки при нажатии&Nклавиши «X» вы перейдете в режим редактирования", 
+							"Если вы не поставите пост&Nройку в течении первых трех дней, то вы проиграете, поэтому не затягивайте с этим!", "Также вы проиграете если истратите все запасы воды илиеды и не восстановите их &Nтечении двух игровых суток",
+							"В день вы можете ставить небольше, чем по 2 постройки&Nкаждого типа. Их стоимость и всю информацию вы може&Nте посмотреть в «книге игро&Nка», расположенной в главномменю и меню паузы.", "*Закройте меню выбора&Nпостроек*"]
 		tX = vx + 700
 		tY = vy + 220
 		OffsetCount = 480
@@ -55,8 +57,52 @@ switch (global.stageOfTutorial) {
 					global.timeLimit = 1
 					global.x2Time = 0
 					break;
+				case 7:
+					depth = -90000
+					draw_sprite(Sp_tutorialDark, 5, vx, vy)
+					global.menuOpen = 1
+					break;
+				case 8:
+					depth = -90000
+					draw_sprite(Sp_tutorialDark, 6, vx, vy)
+					break;
+				case 9:
+					depth = -90000
+					draw_sprite(Sp_tutorialDark, 7, vx, vy)
+					break;
+				case 10:
+					depth = -90000
+					draw_sprite(Sp_tutorialDark, 7, vx, vy)
+					break;
+				case 11:
+					depth = -90000
+					draw_sprite(Sp_tutorialDark, 8, vx, vy)
+					break;
+				case 12:
+					depth = -90000
+					draw_sprite(Sp_tutorialDark, 9, vx, vy)
+					break;
+				case 13:
+					depth = -90000
+					draw_sprite(Sp_tutorialDark, 10, vx, vy)
+					break;
+				case 18:
+					depth = -90000
+					draw_sprite(Sp_tutorialDark, 11, vx, vy)
+					global.menuButLimit = 0
+					break;
 		}
 		depth = -90010
+		lastImIndex = playDialog(global.StageText[global.textNum], F_mainDialog, display_text_length, tX + 16, tY + 16, OffsetCount, tX, tY, Sp_tutorTablet, tabletDelay, global.newImIndex, lastImIndex)	
+		break;
+	case 4: 
+		global.StageText = ["Вы попали в мини-игру, после прохождения которой вы получите энергию", "В данной мини-игре вам предстоит сэкономить электричество и выключить как можно больше лампочек, всего их 10. За каждую выключенную лампочку вы получите по 5 энергии", 
+							"Для ее прохождения на стене расположены 3 выключателя. Каждый выключатель случайным образом отвечает за 1-5 лампочек.", "Выйти можно подойдя к двери и нажав клавишу «E» или на значок", "Каждую мини-игру можно пройти по 2 раза в день", 
+							"*Попробуйте выключить лампочки*"]
+		tX = vx + 700
+		tY = vy + 220
+		OffsetCount = 480
+		depth = -99999999
 		lastImIndex = playDialog(global.StageText[global.textNum], F_mainDialog, display_text_length, tX + 16, tY + 16, OffsetCount, tX, tY, Sp_tutorTablet, tabletDelay, global.newImIndex, lastImIndex)	
 		break;
 }
