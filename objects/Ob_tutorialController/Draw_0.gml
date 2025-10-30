@@ -96,11 +96,50 @@ switch (global.stageOfTutorial) {
 		lastImIndex = playDialog(global.StageText[global.textNum], F_mainDialog, display_text_length, tX + 16, tY + 16, OffsetCount, tX, tY, Sp_tutorTablet, tabletDelay, global.newImIndex, lastImIndex)	
 		break;
 	case 4: 
-		global.StageText = ["Вы попали в мини-игру, после прохождения которой вы получите энергию", "В данной мини-игре вам предстоит сэкономить электричество и выключить как можно больше лампочек, всего их 10. За каждую выключенную лампочку вы получите по 5 энергии", 
-							"Для ее прохождения на стене расположены 3 выключателя. Каждый выключатель случайным образом отвечает за 1-5 лампочек.", "Выйти можно подойдя к двери и нажав клавишу «E» или на значок", "Каждую мини-игру можно пройти по 2 раза в день", 
-							"*Попробуйте выключить лампочки*"]
+		global.StageText = ["Вы попали в мини-игру,&Nпосле прохождения которой&Nвы получите энергию", "В данной мини-игре вам предстоит сэкономить электри&Nчество и выключить как мож&Nно больше лампочек, всего&Nих 1&O0. За каждую выключен&Nную лампочку вы получите по5 энергии", 
+							"Для ее прохождения на стенерасположены 3 выклю&Nчателя&D. Каждый выключательслучайным образом отвечаетза 1&D&O-&E5 лампочек.", "Выйти можно подойдя к две&Nри и нажав клавишу «E» или&Nна значок", "Каждую мини-игру можно&Nпройти по 2 раза в день", 
+							"*Попробуйте выключить&Nлампочки*"]
 		tX = vx + 700
-		tY = vy + 220
+		tY = vy + 260
+		switch (global.textNum) {
+				case 1: 
+					depth = -900000
+					draw_sprite(Sp_tutorialDark, 19, vx, vy)
+					break;
+				case 2: 
+					depth = -900000
+					draw_sprite(Sp_tutorialDark, 20, vx, vy)
+					break;
+				case 3: 
+					depth = -900000
+					draw_sprite(Sp_tutorialDark, 21, vx, vy)
+					break
+				case 5: 
+					depth = -900000
+					draw_sprite(Sp_tutorialDark, 20, vx, vy)
+					break;
+		}
+		OffsetCount = 480
+		depth = -99999999
+		lastImIndex = playDialog(global.StageText[global.textNum], F_mainDialog, display_text_length, tX + 16, tY + 16, OffsetCount, tX, tY, Sp_tutorTablet, tabletDelay, global.newImIndex, lastImIndex)	
+		break;
+	case 5: 
+		global.StageText = ["Вы попали в мини-игру, пос&Nле прохождения которой вы&Nполучите воду", "В данной мини-игре вам предстоит проверить свои навыкиловкости и реакции, собрав&Nкак можно больше «кружков&Nводы». После сбора всех&N«кружков» вы получите до 50единиц воды", 
+							"Каждую мини-игру можно&Nпройти по 2 раза в день", "*Нажмите на «кружок с во&Nдой»*"]
+		tX = vx + 700
+		tY = vy + 260
+		switch (global.textNum) {
+				case 1: 
+					Ob_WaterMinigamePick.image_index = 1
+					break;
+				case 2: 
+					Ob_WaterMinigamePick.image_index = 0
+					break;
+				case 3: 
+					Ob_WaterMinigamePick.image_index = 1
+					global.WMTapLimit = 0
+					break
+		}
 		OffsetCount = 480
 		depth = -99999999
 		lastImIndex = playDialog(global.StageText[global.textNum], F_mainDialog, display_text_length, tX + 16, tY + 16, OffsetCount, tX, tY, Sp_tutorTablet, tabletDelay, global.newImIndex, lastImIndex)	

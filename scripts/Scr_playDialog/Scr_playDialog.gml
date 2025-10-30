@@ -53,7 +53,15 @@ function playDialog(_text, f_dialog, disp_txt_len = 0, _x, _y, _OffsetCount, _tX
 				case "O":
 					_offset -= 7
 					noOffset = 1
-				break	
+				break
+				case "D":
+					_offset -= 3
+					noOffset = 1
+				break
+				case "E":
+					_offset += 3
+					noOffset = 1
+				break
 			}
 			i ++
 			_tag_count += 2

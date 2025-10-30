@@ -10,4 +10,12 @@ if global.stageOfTutorial == 3 {
 	global.pickHousesLimit = 0
 	global.timeLimit = 0
 	global.junkLimit = 0
+	global.switcherLimit = 0
+	global.doorLimit = 0
+	global.waterMinigameLimit = 0
+	global.WMTapLimit = 0
+}
+if global.stageOfTutorial == 4 {
+	global.switcherLimit = 1
+	global.doorLimit = 1
 }

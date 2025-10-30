@@ -1,7 +1,7 @@
 /// @description Вставьте описание здесь
 // Вы можете записать свой код в этом редакторе
 
-if keyboard_check_pressed(ord("E")) {
+if keyboard_check_pressed(ord("E")) and global.doorLimit == 0 {
 	if global.cooldownDoor = 0 and global.cooldownBasement = 0 {
 		global.EnterInTheBasement = 0
 		global.EnergyMinigameStop = 1

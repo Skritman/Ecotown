@@ -8,8 +8,17 @@ if global.counterWaterMinigamePlayed < 2 and global.droughtIsOn == 0 {
 	instance_activate_object(Ob_WaterMinigameBackground)
 	instance_activate_object(Ob_WaterMinigamePick)
 	instance_activate_object(Ob_WaterMinigameController)
+	instance_activate_object(Ob_tutorialController)
+	instance_activate_object(Ob_textTutorialController)
 	instance_create_depth(vx, vy, -1, Ob_WaterMinigameBackground)
 	global.WaterStarted = 1
+	if global.isWaterTutorGone == 0 {
+		Ob_tutorialController.alarm[5] = 5
+		Ob_WaterMinigameController.xx = 150
+		Ob_WaterMinigameController.xy = 400
+		Ob_WaterMinigameController.tutorial = 1
+		global.isWaterTutorGone = 1
+	}
 	instance_destroy()
 }
 else {

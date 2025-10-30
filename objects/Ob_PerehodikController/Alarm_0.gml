@@ -6,6 +6,9 @@ var vy = camera_get_view_y(view_camera[0]);
 
 instance_deactivate_all(true)
 instance_activate_object(Ob_PerehodBlin)
+instance_activate_object(Ob_tutorialController)
+instance_activate_object(Ob_textTutorialController)
+instance_activate_object(Ob_tutorialDark)
 instance_activate_object(Ob_Lamp_1)
 instance_activate_object(Ob_Lamp_2)
 instance_activate_object(Ob_Lamp_3)

@@ -9,3 +9,5 @@ global.counterWaterCreated = 0
 global.StopWaterMinigame = 0
 
 global.counterWaterMinigamePlayed = 0
+
+tutorial = 0
