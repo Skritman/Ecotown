@@ -81,7 +81,7 @@ for (var i = 0; i < instance_number(Ob_PileOfMaterials); i ++) {
 		break
 	}	
 }
-if global.collisionMaterialsDetected == 1 and global.MaterialsSignSpawned == 0 and global.junkLimit == 1 {
+if global.collisionMaterialsDetected == 1 and global.MaterialsSignSpawned == 0 and global.junkLimit == 0 {
 	instance_create_depth(XMaterials + 60, YMaterials - 30, -3200, Ob_MaterialsSign)	
 	global.MaterialsSignSpawned = 1
 }

@@ -19,7 +19,7 @@ function playDialog(_text, f_dialog, disp_txt_len = 0, _x, _y, _OffsetCount, _tX
 			alarm[2] = 1 // Установка delay
 		}
 		else {
-			alarm[1] = 1 // Счетчик delay при конце вывода текст
+			alarm[1] = 1 // Счетчик delay при конце вывода текста
 		}
 	}
 	
@@ -68,7 +68,7 @@ function playDialog(_text, f_dialog, disp_txt_len = 0, _x, _y, _OffsetCount, _tX
 			continue
 		}
 		if (_x + _offset > _OffsetCount + _tX) and (noOffset == 0) {
-			_line += 31
+			_line += 34
 			_offset = 0
 		}
 		draw_text(_x + _offset,_y + _line,_char)

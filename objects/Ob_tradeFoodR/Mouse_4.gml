@@ -1,13 +1,14 @@
 /// @description Вставьте описание здесь
 // Вы можете записать свой код в этом редакторе
 
-if global.LeftTrade != 3 {
-	global.RightTrade = 3
+if global.tradeResLimit == 0 {
+	if global.LeftTrade != 3 {
+		global.RightTrade = 3
+	}
+	else {
+		global.swapTrade = 1
+	}
 }
-else {
-	global.swapTrade = 1
-}
-
 
 
 

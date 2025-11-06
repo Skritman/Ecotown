@@ -15,3 +15,6 @@ if global.textNum == 4 and global.stageOfTutorial == 2 and global.isTextShown ==
 		global.x2Time = 1
 	}
 }
+else if (global.textNum == 4 or global.textNum == 5) and global.stageOfTutorial == 8 and global.isTextShown == 1 and keyboard_check_pressed(ord("E")) {
+	global.textNum ++
+}

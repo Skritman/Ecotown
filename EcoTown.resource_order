@@ -267,6 +267,7 @@
     {"name":"Sp_Tree","order":5,"path":"sprites/Sp_Tree/Sp_Tree.yy",},
     {"name":"Sp_trotuar","order":2,"path":"sprites/Sp_trotuar/Sp_trotuar.yy",},
     {"name":"Sp_tutorialDark","order":20,"path":"sprites/Sp_tutorialDark/Sp_tutorialDark.yy",},
+    {"name":"Sp_tutorialDark2","order":21,"path":"sprites/Sp_tutorialDark2/Sp_tutorialDark2.yy",},
     {"name":"Sp_tutorTablet","order":19,"path":"sprites/Sp_tutorTablet/Sp_tutorTablet.yy",},
     {"name":"Sp_wall","order":10,"path":"sprites/Sp_wall/Sp_wall.yy",},
     {"name":"Sp_WaterMinigameBackground","order":1,"path":"sprites/Sp_WaterMinigameBackground/Sp_WaterMinigameBackground.yy",},

@@ -10,7 +10,12 @@ if global.inTrade = 0 {
 }
 
 else if global.inTrade = 1 {
-	x = vx + 930
+	if global.stageOfTutorial != 8 {
+		x = vx + 930
+	}
+	else {
+		x = vx + 730	
+	}
 	y = vy + 252
 }	
 

@@ -4,6 +4,9 @@ function Deactivate_objs_before_trade()
 // Вырубает строительство, ходьбу, взаимодействие с объектами и тд, ибо мы находимся в трейде
 {
 	instance_deactivate_all(false)
+	instance_activate_object(Ob_tutorialController)
+	instance_activate_object(Ob_tutorialDark)
+	instance_activate_object(Ob_textTutorialController)
 	instance_activate_object(Ob_tradeMenu)
 	instance_activate_object(Ob_timeControllerNight)
 	instance_activate_object(Ob_x2TimeController)

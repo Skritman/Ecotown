@@ -316,6 +316,7 @@
     {"id":{"name":"Sp_Tree","path":"sprites/Sp_Tree/Sp_Tree.yy",},},
     {"id":{"name":"Sp_trotuar","path":"sprites/Sp_trotuar/Sp_trotuar.yy",},},
     {"id":{"name":"Sp_tutorialDark","path":"sprites/Sp_tutorialDark/Sp_tutorialDark.yy",},},
+    {"id":{"name":"Sp_tutorialDark2","path":"sprites/Sp_tutorialDark2/Sp_tutorialDark2.yy",},},
     {"id":{"name":"Sp_tutorTablet","path":"sprites/Sp_tutorTablet/Sp_tutorTablet.yy",},},
     {"id":{"name":"Sp_wall","path":"sprites/Sp_wall/Sp_wall.yy",},},
     {"id":{"name":"Sp_water","path":"sprites/Sp_water/Sp_water.yy",},},

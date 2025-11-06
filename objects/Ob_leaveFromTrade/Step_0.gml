@@ -10,11 +10,16 @@ if global.inTrade = 0 {
 }
 
 else if global.inTrade = 1 {
-	x = vx + 263
+	if global.stageOfTutorial != 8 {
+		x = vx + 263
+	}
+	else {
+		x = vx + 63	
+	}
 	y = vy + 113
 }	
 	
-if keyboard_check_pressed(vk_escape) {
+if keyboard_check_pressed(vk_escape) and global.tradeExitLimit == 0 {
 	instance_activate_all()
 	Ob_controller.alarm[9] = 2
 }

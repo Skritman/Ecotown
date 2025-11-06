@@ -14,6 +14,11 @@ if global.stageOfTutorial == 3 {
 	global.doorLimit = 0
 	global.waterMinigameLimit = 0
 	global.WMTapLimit = 0
+	global.EditLimit = 0
+	global.tradeResLimit = 0
+	global.tradeNumLimit = 0
+	global.tradeButLimit = 0
+	global.tradeExitLimit = 0
 }
 if global.stageOfTutorial == 4 {
 	global.switcherLimit = 1

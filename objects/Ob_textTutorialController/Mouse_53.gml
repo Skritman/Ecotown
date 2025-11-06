@@ -21,6 +21,11 @@ if global.stageOfTutorial != 0 and cooldown == 0 {
 			Ob_tutorialController.display_txt_speed = 4
 		}
 	}
+	else if global.stageOfTutorial == 8 and (global.textNum == 4 or global.textNum == 5 or global.textNum == 7 or global.textNum == 8) {
+		if global.isTextShown == 0 {
+			Ob_tutorialController.display_txt_speed = 4
+		}
+	}
 	else {
 		if global.isTextShown == 1 {
 			if global.textNum == array_length(global.StageText) - 1 {

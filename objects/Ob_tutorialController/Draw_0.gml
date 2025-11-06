@@ -144,4 +144,78 @@ switch (global.stageOfTutorial) {
 		depth = -99999999
 		lastImIndex = playDialog(global.StageText[global.textNum], F_mainDialog, display_text_length, tX + 16, tY + 16, OffsetCount, tX, tY, Sp_tutorTablet, tabletDelay, global.newImIndex, lastImIndex)	
 		break;
+	case 6: 
+		global.StageText = ["Вы наткнулись на груду c&Nмусором", "Шанс ее появления 30%, но скаждым днем он растет до&N70%", "Также за каждый дом шанс&Nрастет на 5%, но за каждый&Nзавод он уменьшается на&N50%",
+							"Подойдя к ней, появляется&Nзначок, при нажатии на кото&Nрый или на клавишу «E» ты&Nсоберешь ее. После сбора ты получишь от 25-80 стройма&Nтериалов"]
+		tX = vx + 700
+		tY = vy + 260
+		OffsetCount = 480
+		depth = -99999999
+		lastImIndex = playDialog(global.StageText[global.textNum], F_mainDialog, display_text_length, tX + 16, tY + 16, OffsetCount, tX, tY, Sp_tutorTablet, tabletDelay, global.newImIndex, lastImIndex)	
+		break;
+	case 7: 
+		global.StageText = ["Вы зашли в режим редакти&Nрования построек", "Все постройки стали полу&Nпрозрачные и красные", "Для того, чтобы выбрать постройку требуется нажать пра&Nвой кнопкой по одной из них,&Nи она привяжется к курсору&Nмыши",
+							"Также, как и при обычной пос&Nтановке, мы не можем установить постройку на дорогу,&Nдругие постройки или же&Nпредметы окружения&N(кроме травы и камней)", 
+							"После нажатия левой кнопки мыши происходит отвязка и&Nпостановка постройки", "Для выхода из режима&Nредактирования нажмите&Nклавишу «X»"]
+		tX = vx + 700
+		tY = vy + 260
+		OffsetCount = 480
+		depth = -99999999
+		lastImIndex = playDialog(global.StageText[global.textNum], F_mainDialog, display_text_length, tX + 16, tY + 16, OffsetCount, tX, tY, Sp_tutorTablet, tabletDelay, global.newImIndex, lastImIndex)	
+		break;
+	case 8: 
+		global.StageText = ["Вы попали на рынок", "В этом режиме невозможна&Nходьба, а также вход в меню&Nпаузы", "В левом столбце вы выби&Nраете ресурс, который хотитеотдать", "В правом столбце вы выби&Nраете ресурс, который хотитеполучить", "*выберете ресурс, который&Nхотите отдать/получить и&Nнажмите «E» на клавиатуре*", 
+							"Отлично! Теперь введите&Nколичество ресурсов, кото&Nрые хотите отдать, и вы&Nувидите сколько ресурсов&Nполучите&N*Введите число ресурсов в&Nстроку и нажмите «E» на&Nклавиатуре*", "Число автоматически&Nподстраивается под курс&Nобмена, который можно пос&Nмотреть в «книге игрока»", "Нажмите на кнопку «Обмен»&Nили на клавишу «Пробел» длясовершения сделки", 
+							"*Закройте меню рынка*"]
+		tX = vx + 770
+		tY = vy + 400
+		switch (global.textNum) {
+				case 0: 
+					depth = -900000
+					draw_sprite(Sp_tutorialDark2, 0, vx, vy)
+					break;
+				case 1: 
+					depth = -900000
+					draw_sprite(Sp_tutorialDark2, 0, vx, vy)
+					break;
+				case 2: 
+					depth = -900000
+					draw_sprite(Sp_tutorialDark2, 1, vx, vy)
+					break;
+				case 3: 
+					depth = -900000
+					draw_sprite(Sp_tutorialDark2, 2, vx, vy)
+					break
+				case 4: 
+					depth = -900000
+					global.tradeResLimit = 0
+					draw_sprite(Sp_tutorialDark2, 3, vx, vy)
+					break;
+				case 5: 
+					depth = -900000
+					draw_sprite(Sp_tutorialDark2, 4, vx, vy)
+					global.tradeNumLimit = 0
+					global.tradeResLimit = 1
+					break;
+				case 6: 
+					depth = -900000
+					draw_sprite(Sp_tutorialDark2, 4, vx, vy)
+					global.tradeNumLimit = 1
+					break;
+				case 7: 
+					depth = -900000
+					draw_sprite(Sp_tutorialDark2, 5, vx, vy)
+					global.tradeButLimit = 0
+					break;
+				case 8	: 
+					depth = -900000
+					draw_sprite(Sp_tutorialDark2, 6, vx, vy)
+					global.tradeButLimit = 1
+					global.tradeExitLimit = 0
+					break;
+		}
+		OffsetCount = 480
+		depth = -99999999
+		lastImIndex = playDialog(global.StageText[global.textNum], F_mainDialog, display_text_length, tX + 16, tY + 16, OffsetCount, tX, tY, Sp_tutorTablet, tabletDelay, global.newImIndex, lastImIndex)	
+		break;
 }
