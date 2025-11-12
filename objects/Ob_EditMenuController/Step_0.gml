@@ -2,7 +2,7 @@
 // Вы можете записать свой код в этом редакторе
 
 if keyboard_check_pressed(ord("X")) and global.Editing = 0 and global.housePicked = 0 and global.greenHousePicked = 0 and global.factoryPicked = 0 and global.waterReserviorPicked = 0 and global.windTurbinePicked = 0 
-and (global.numsOfH != 0 or global.numsOfF != 0 or global.numsOfGH != 0 or global.numsOfWR != 0 or global.numsOfWT != 0) {
+and (global.numsOfH != 0 or global.numsOfF != 0 or global.numsOfGH != 0 or global.numsOfWR != 0 or global.numsOfWT != 0) and global.EditLimit == 0 {
 	if global.isEditTutorGone == 0 {
 		Ob_tutorialController.alarm[7] = 5
 		global.isEditTutorGone = 1

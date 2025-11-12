@@ -48,7 +48,6 @@ if global.people >= 1000 and global.junk <= 1000 {
 }
 
 // Скип дня
-/*
 if keyboard_check_pressed(ord("J")) {
 	global.Hour = 7
 	global.Minute = 00
@@ -60,13 +59,16 @@ if keyboard_check_pressed(ord("J")) {
 	alarm[0] = 1
 	alarm[6] = 1
 }
-*/
 
-// Появление рандом ивентов
+// Появление рандом ивентов и объявление туториала
 
 var vx = camera_get_view_x(view_camera[0]);
 var vy = camera_get_view_y(view_camera[0]);
 
+if global.isEventTutorGone == 0 and global.whatEvent != "none" {
+	Ob_tutorialController.alarm[9] = 540
+	global.isEventTutorGone = 1
+}
 
 switch (global.whatEvent) {
 	case "Drought": instance_create_depth(vx + 103, vy + 35, -1000000, Ob_droughtEvent)
