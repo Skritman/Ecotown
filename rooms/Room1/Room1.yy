@@ -301,6 +301,7 @@
     {"name":"inst_43450647","path":"rooms/Room1/Room1.yy",},
     {"name":"inst_227DAB15","path":"rooms/Room1/Room1.yy",},
     {"name":"inst_3E34DE75","path":"rooms/Room1/Room1.yy",},
+    {"name":"inst_27EFB646","path":"rooms/Room1/Room1.yy",},
   ],
   "isDnd":false,
   "layers":[
@@ -590,6 +591,7 @@
         {"$GMRInstance":"v1","%Name":"inst_4BBD6005","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_4BBD6005","objectId":{"name":"Ob_x2TimeController","path":"objects/Ob_x2TimeController/Ob_x2TimeController.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":352.0,"y":-32.0,},
         {"$GMRInstance":"v1","%Name":"inst_389D05ED","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_389D05ED","objectId":{"name":"Ob_StartTrading","path":"objects/Ob_StartTrading/Ob_StartTrading.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":-160.0,"y":992.0,},
         {"$GMRInstance":"v1","%Name":"inst_227DAB15","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_227DAB15","objectId":{"name":"Ob_eventsController","path":"objects/Ob_eventsController/Ob_eventsController.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":480.0,"y":-32.0,},
+        {"$GMRInstance":"v1","%Name":"inst_27EFB646","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_27EFB646","objectId":{"name":"Ob_PileOfMaterials","path":"objects/Ob_PileOfMaterials/Ob_PileOfMaterials.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":512.0,"y":192.0,},
       ],"layers":[],"name":"Instances","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":true,"visible":true,},
     {"$GMRTileLayer":"","%Name":"Tiles_Trotuar","depth":100,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_Trotuar","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":64,"SerialiseWidth":64,"TileCompressedData":[
           -14,-2147483648,1,1,-4,-2147483648,1,1,-7,-2147483648,2,13,14,-3,0,-6,-2147483648,2,2,3,-38,-2147483648,

@@ -115,9 +115,16 @@ switch (global.stageOfTutorial) {
 		lastImIndex = playDialog(global.StageText[global.textNum], F_mainDialog, display_text_length, tX + 16, tY + 16, OffsetCount, tX, tY, Sp_tutorTablet, tabletDelay, global.newImIndex, lastImIndex)	
 		break;
 	case 4: 
-		global.StageText = ["Вы попали в мини-игру,&Nпосле прохождения которой&Nвы получите энергию", "В данной мини-игре вам предстоит сэкономить электри&Nчество и выключить как мож&Nно больше лампочек, всего&Nих 1&O0. За каждую выключен&Nную лампочку вы получите по5 энергии", 
-							"Для ее прохождения на стенерасположены 3 выклю&Nчателя&D. Каждый выключательслучайным образом отвечаетза 1&D&O-&E5 лампочек.", "Выйти можно подойдя к две&Nри и нажав клавишу «E» или&Nна значок", "Каждую мини-игру можно&Nпройти по 2 раза в день", 
-							"*Попробуйте выключить&Nлампочки*"]
+		if global.engLang == 1 {
+			global.StageText = ["You have entered a mini-game,after completing which you will&Nreceive energy", "In this mini-game, you have to&Nsave electricity and turn off as&Nmany light bulbs as possible, 1&O0 in total. For each light bulb you&Nturn off, you will receive 5 ener&Ngy points", 
+								"There are three switches on thewall to operate it. Each switch&Nrandomly controls 1&D&O-&E5 light&Nbulbs", "You can exit by approaching thedoor and pressing the «E» key&Nor the icon", "Each mini-game can be played&Ntwice a day", 
+								"*Try turning off the lights*"]
+		}
+		else {
+			global.StageText = ["Вы попали в мини-игру,&Nпосле прохождения которой&Nвы получите энергию", "В данной мини-игре вам предстоит сэкономить электри&Nчество и выключить как мож&Nно больше лампочек, всего&Nих 1&O0. За каждую выключен&Nную лампочку вы получите по5 энергии", 
+								"Для ее прохождения на стенерасположены 3 выклю&Nчателя&D. Каждый выключательслучайным образом отвечаетза 1&D&O-&E5 лампочек.", "Выйти можно подойдя к две&Nри и нажав клавишу «E» или&Nна значок", "Каждую мини-игру можно&Nпройти по 2 раза в день", 
+								"*Попробуйте выключить&Nлампочки*"]
+		}
 		tX = vx + 700
 		tY = vy + 260
 		switch (global.textNum) {
@@ -142,9 +149,15 @@ switch (global.stageOfTutorial) {
 		depth = -99999999
 		lastImIndex = playDialog(global.StageText[global.textNum], F_mainDialog, display_text_length, tX + 16, tY + 16, OffsetCount, tX, tY, Sp_tutorTablet, tabletDelay, global.newImIndex, lastImIndex)	
 		break;
-	case 5: 
-		global.StageText = ["Вы попали в мини-игру, пос&Nле прохождения которой вы&Nполучите воду", "В данной мини-игре вам предстоит проверить свои навыкиловкости и реакции, собрав&Nкак можно больше «кружков&Nводы». После сбора всех&N«кружков» вы получите до 50единиц воды", 
-							"Каждую мини-игру можно&Nпройти по 2 раза в день", "*Нажмите на «кружок с во&Nдой»*"]
+	case 5:
+		if global.engLang == 1 { 
+			global.StageText = ["You have entered a mini-game,after completing which you will&Nreceive water", "In this mini-game, you will test&Nyour agility and reaction skills bycollecting as many «circles of&Nwater» as possible. After col&Nlecting all the «circles», you will receive up to 50 units of water", 
+								"Each mini-game can be played&Ntwice a day", "*Click on the «water circle»*"]
+		}
+		else {
+			global.StageText = ["Вы попали в мини-игру, пос&Nле прохождения которой вы&Nполучите воду", "В данной мини-игре вам предстоит проверить свои навыкиловкости и реакции, собрав&Nкак можно больше «кружков&Nводы». После сбора всех&N«кружков» вы получите до 50единиц воды", 
+								"Каждую мини-игру можно&Nпройти по 2 раза в день", "*Нажмите на «кружок с во&Nдой»*"]
+		}
 		tX = vx + 700
 		tY = vy + 260
 		switch (global.textNum) {
@@ -163,9 +176,15 @@ switch (global.stageOfTutorial) {
 		depth = -99999999
 		lastImIndex = playDialog(global.StageText[global.textNum], F_mainDialog, display_text_length, tX + 16, tY + 16, OffsetCount, tX, tY, Sp_tutorTablet, tabletDelay, global.newImIndex, lastImIndex)	
 		break;
-	case 6: 
-		global.StageText = ["Вы наткнулись на груду c&Nмусором", "Шанс ее появления 30%, но скаждым днем он растет до&N70%", "Также за каждый дом шанс&Nрастет на 5%, но за каждый&Nзавод он уменьшается на&N50%",
-							"Подойдя к ней, появляется&Nзначок, при нажатии на кото&Nрый или на клавишу «E» ты&Nсоберешь ее. После сбора ты получишь от 25-80 стройма&Nтериалов"]
+	case 6:
+		if global.engLang == 1 {
+			global.StageText = ["You stumbled upon a pile of&Ntrash", "The chance of its appearance is30%, but it increases to 70%&Nevery day", "Also, for each house, the&Nchance increases by 5%, but&Nfor each factory, it decreases&Nby 50%",
+								"When you approach it, an icon&Nappears. Click on it or press the«E» key to collect. After collect&Ning it, you will receive 25-80&Nbuilding materials"]
+		}
+		else {
+			global.StageText = ["Вы наткнулись на груду c&Nмусором", "Шанс ее появления 30%, но скаждым днем он растет до&N70%", "Также за каждый дом шанс&Nрастет на 5%, но за каждый&Nзавод он уменьшается на&N50%",
+								"Подойдя к ней, появляется&Nзначок, при нажатии на кото&Nрый или на клавишу «E» ты&Nсоберешь ее. После сбора ты получишь от 25-80 стройма&Nтериалов"]
+		}
 		tX = vx + 700
 		tY = vy + 260
 		OffsetCount = 480
@@ -173,9 +192,16 @@ switch (global.stageOfTutorial) {
 		lastImIndex = playDialog(global.StageText[global.textNum], F_mainDialog, display_text_length, tX + 16, tY + 16, OffsetCount, tX, tY, Sp_tutorTablet, tabletDelay, global.newImIndex, lastImIndex)	
 		break;
 	case 7: 
-		global.StageText = ["Вы зашли в режим редакти&Nрования построек", "Все постройки стали полу&Nпрозрачные и красные", "Для того, чтобы выбрать постройку требуется нажать пра&Nвой кнопкой по одной из них,&Nи она привяжется к курсору&Nмыши",
-							"Также, как и при обычной пос&Nтановке, мы не можем установить постройку на дорогу,&Nдругие постройки или же&Nпредметы окружения&N(кроме травы и камней)", 
-							"После нажатия левой кнопки мыши происходит отвязка и&Nпостановка постройки", "Для выхода из режима&Nредактирования нажмите&Nклавишу «X»"]
+		if global.engLang == 1 {
+			global.StageText = ["You have entered building&Nediting mode", "All buildings became translucentand red", "To select a building, right-click&Non one of them and it will attachitself to the mouse cursor",
+								"As with a normal placement, wecannot place the building on a&Nroad, other buildings, or sur&Nrounding obj&Eects&N(except for grass and stones)", 
+								"After pressing the left mouse&Nbutton, the building is unlinked&Nand positioned", "To exit edit mode, press the «X»key"]
+		}
+		else {
+			global.StageText = ["Вы зашли в режим редакти&Nрования построек", "Все постройки стали полу&Nпрозрачные и красные", "Для того, чтобы выбрать постройку требуется нажать пра&Nвой кнопкой по одной из них,&Nи она привяжется к курсору&Nмыши",
+								"Также, как и при обычной пос&Nтановке, мы не можем установить постройку на дорогу,&Nдругие постройки или же&Nпредметы окружения&N(кроме травы и камней)", 
+								"После нажатия левой кнопки мыши происходит отвязка и&Nпостановка постройки", "Для выхода из режима&Nредактирования нажмите&Nклавишу «X»"]
+		}
 		tX = vx + 700
 		tY = vy + 260
 		OffsetCount = 480
