@@ -12,6 +12,6 @@ global.minigamesLimit = 1
 global.menuButLimit = 1
 global.pickHousesLimit = 1
 global.timeLimit = 1
-global.stageOfTutorial = 3
+global.stageOfTutorial = 1
 global.junkLimit = 1
 room_goto(Room1)

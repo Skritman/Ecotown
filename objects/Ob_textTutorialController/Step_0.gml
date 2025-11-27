@@ -1,7 +1,7 @@
 /// @description Вставьте описание здесь
 // Вы можете записать свой код в этом редакторе
 
-if global.stageOfTutorial != 0 and cooldownFlag == 1 {
+if global.stageOfTutorial != 0 and global.stageOfTutorial != 3 and cooldownFlag == 1 {
 	alarm[0] = 15
 	cooldownFlag = 0
 }

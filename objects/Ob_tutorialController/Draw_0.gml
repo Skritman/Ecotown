@@ -5,6 +5,12 @@ var vy = camera_get_view_y(view_camera[0]);
 
 switch (global.stageOfTutorial) {
 	case 1:
+		global.isEditTutorGone = 0
+		global.isWaterTutorGone = 0
+		global.isTradeTutorGone = 0
+		global.isJunkTutorGone = 0
+		global.isEnergyTutorGone = 0
+		global.isEventTutorGone = 0
 		if global.engLang == 1 {
 			global.StageText = ["Welcome to Ecotown...", "You will have to build an environmentally friendly city using the&Nresources provided, buildings,&Nmini-games, and taking into&Naccount external conditions."]
 		}
@@ -209,9 +215,16 @@ switch (global.stageOfTutorial) {
 		lastImIndex = playDialog(global.StageText[global.textNum], F_mainDialog, display_text_length, tX + 16, tY + 16, OffsetCount, tX, tY, Sp_tutorTablet, tabletDelay, global.newImIndex, lastImIndex)	
 		break;
 	case 8: 
-		global.StageText = ["Вы попали на рынок", "В этом режиме невозможна&Nходьба, а также вход в меню&Nпаузы", "В левом столбце вы выби&Nраете ресурс, который хотитеотдать", "В правом столбце вы выби&Nраете ресурс, который хотитеполучить", "*выберете ресурс, который&Nхотите отдать/получить и&Nнажмите «E» на клавиатуре*", 
-							"Отлично! Теперь введите&Nколичество ресурсов, кото&Nрые хотите отдать, и вы&Nувидите сколько ресурсов&Nполучите&N*Введите число ресурсов в&Nстроку и нажмите «E» на&Nклавиатуре*", "Число автоматически&Nподстраивается под курс&Nобмена, который можно пос&Nмотреть в «книге игрока»", "Нажмите на кнопку «Обмен»&Nили на клавишу «Пробел» длясовершения сделки", 
-							"*Закройте меню рынка*"]
+		if global.engLang == 1 {
+			global.StageText = ["You've arrived at the market", "In this mode, walking is not pos&Nsible, nor is entering the pause&Nmenu", "In the left column, you select&Nthe resource you want to give&Naway", "In the right column, select the&Nresource you want to receive", "*Select the resource you want&Nto give/receive and press «E»&Non your keyboard*", 
+								"Great! Now enter the amount&Nof resources you want to give&Naway, and you will see how&Nmany resources you will receive&N*Enter the number of resour&Nces in the line and press «E»&Non your keyboard*", "The number automatically&Nadj&Eusts to the exchange rate,&Nwhich can be viewed in the&N«player's book»", "Click on the «Exchange» button or press the «Space» key to&Ncomplete the transaction", 
+								"*Close the market menu*"]
+		}
+		else {
+			global.StageText = ["Вы попали на рынок", "В этом режиме невозможна&Nходьба, а также вход в меню&Nпаузы", "В левом столбце вы выби&Nраете ресурс, который хотитеотдать", "В правом столбце вы выби&Nраете ресурс, который хотитеполучить", "*выберете ресурс, который&Nхотите отдать/получить и&Nнажмите «E» на клавиатуре*", 
+								"Отлично! Теперь введите&Nколичество ресурсов, кото&Nрые хотите отдать, и вы&Nувидите сколько ресурсов&Nполучите&N*Введите число ресурсов в&Nстроку и нажмите «E» на&Nклавиатуре*", "Число автоматически&Nподстраивается под курс&Nобмена, который можно пос&Nмотреть в «книге игрока»", "Нажмите на кнопку «Обмен»&Nили на клавишу «Пробел» длясовершения сделки", 
+								"*Закройте меню рынка*"]
+		}
 		tX = vx + 770
 		tY = vy + 400
 		switch (global.textNum) {
@@ -246,6 +259,7 @@ switch (global.stageOfTutorial) {
 					depth = -900000
 					draw_sprite(Sp_tutorialDark2, 4, vx, vy)
 					global.tradeNumLimit = 1
+					global.tradeButLimit = 1
 					break;
 				case 7: 
 					depth = -900000
@@ -264,9 +278,16 @@ switch (global.stageOfTutorial) {
 		lastImIndex = playDialog(global.StageText[global.textNum], F_mainDialog, display_text_length, tX + 16, tY + 16, OffsetCount, tX, tY, Sp_tutorTablet, tabletDelay, global.newImIndex, lastImIndex)	
 		break;
 	case 9: 
-		global.StageText = ["А вот и ваше первое&Nслучайное событие!", "Случайные события делают&Nигру менее просчитываемой", "Существуют положительные,нейтральные, и отрица&Nтельные события.", "Они имеют некоторый шанс&Nна появление при начале&Nнового дня, а также не&Nпроисходят до 5 дня в игре,&Nдавая игроку фору в развитии", 
-							"Если в течении трех дней&Nпроизойдет два и более слу&Nчайных событий, то со 1&O00%шансом они не появятся в&Nследующие двое игровых суток", "Положительное, или так&Nназываемое «Бафф» событиеимеет шанс на появление&Nравный 25%", "Нейтральное, или же&N«Бафф-Дебафф» событие&Nимеет шанс на появление&Nравный 40%", 
-							"Отрицательное, «Дебафф&Nсобытие имеет шанс на&Nпоявление равный 35%", "Все подробности о всех&Nслучайных событиях вы&Nможете посмотреть в&N«книге игрока»"]
+		if global.engLang == 1 {
+			global.StageText = ["Here's your first random&Nevent!", "Random events make the gameless predictable", "There are positive, neutral, and negative events", "They have a chance of appear&Ning at the start of a new day,&Nand do not occur until the 5th&Nday of the game, giving the&Nplayer a head start in develop&Nment", 
+								"If two or more random events occur within three days, there isa 1&O00% chance that they will&Nnot appear in the next two&Ngame days", "A positive, or so-called «Buff»&Nevent has a 25% chance of&Noccurring", "A neutral, or «Buff-Debuff»&Nevent has a 40% chance of&Noccurring", 
+								"A negative, «Debuff» event hasa 35% chance of occurring", "You can find all the details&Nabout all random events in the&N«player's book.»"]
+		}
+		else {
+			global.StageText = ["А вот и ваше первое&Nслучайное событие!", "Случайные события делают&Nигру менее просчитываемой", "Существуют положительные,нейтральные, и отрица&Nтельные события.", "Они имеют некоторый шанс&Nна появление при начале&Nнового дня, а также не&Nпроисходят до 5 дня в игре,&Nдавая игроку фору в развитии", 
+								"Если в течении трех дней&Nпроизойдет два и более слу&Nчайных событий, то со 1&O00%шансом они не появятся в&Nследующие двое игровых суток", "Положительное, или так&Nназываемое «Бафф» событиеимеет шанс на появление&Nравный 25%", "Нейтральное, или же&N«Бафф-Дебафф» событие&Nимеет шанс на появление&Nравный 40%", 
+								"Отрицательное, «Дебафф»&Nсобытие имеет шанс на&Nпоявление равный 35%", "Все подробности о всех&Nслучайных событиях вы&Nможете посмотреть в&N«книге игрока»"]
+		}
 		tX = vx + 700
 		tY = vy + 260
 		OffsetCount = 480

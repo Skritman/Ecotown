@@ -7,6 +7,7 @@ if global.WMTapLimit == 0 {
 	Ob_WaterMinigameController.tutorial = 0
 	if global.stageOfTutorial == 5 {
 		global.stageOfTutorial = 3	
+		global.textNum = 0
 	}
 	
 	global.counterWaterCought ++

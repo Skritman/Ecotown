@@ -5,6 +5,7 @@ var vy = camera_get_view_y(view_camera[0]);
 
 if global.PlayButtonPlaced = 1 {
 		instance_destroy(Ob_ButtonBack)
+		instance_destroy(Ob_ButtonCompleteTutor)
 		instance_destroy(Ob_NameOfGame)
 		global.ShowFullscreen = 0
 		instance_create_depth(vx, vy, -1, Ob_keybinds)

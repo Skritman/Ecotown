@@ -1,7 +1,7 @@
 /// @description Вставьте описание здесь
 // Вы можете записать свой код в этом редакторе
 
-if global.stageOfTutorial != 0 and cooldown == 0 {
+if global.stageOfTutorial != 0 and global.stageOfTutorial != 3 and cooldown == 0 {
 	if global.stageOfTutorial == 2 and global.textNum == 4 {
 		if global.isTextShown == 0 {
 			Ob_tutorialController.display_txt_speed = 4	
@@ -13,6 +13,7 @@ if global.stageOfTutorial != 0 and cooldown == 0 {
 		}
 		else {
 			global.textNum = 0
+			global.isTextShown = 0
 			global.stageOfTutorial = 3	
 		}
 	}

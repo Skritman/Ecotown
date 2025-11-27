@@ -26,3 +26,4 @@ global.inTrade = 0
 global.amountOfTrade = 0
 global.recieveTrade = 0
 global.stageOfTutorial = 3
+global.textNum = 0
