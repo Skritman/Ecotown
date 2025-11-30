@@ -3,7 +3,7 @@
 var vx = camera_get_view_x(view_camera[0]);
 var vy = camera_get_view_y(view_camera[0]);
 
-if global.PlayButtonPlaced = 1 and global.chooseMenuSpawned == 0 {
+if global.bookOpened == 0 and global.PlayButtonPlaced = 1 and global.chooseMenuSpawned == 0 {
 		instance_destroy(Ob_ButtonPlay)
 		instance_destroy(Ob_ButtonExit)
 		global.ShowFullscreen = 1
@@ -14,7 +14,7 @@ if global.PlayButtonPlaced = 1 and global.chooseMenuSpawned == 0 {
 		instance_create_depth(vx + 64, vy + 316, -1, Ob_ButtonCompleteTutor)
 		instance_destroy(Ob_ButtonSettings)
 }
-else if global.Paused = 1 {
+else if global.bookOpened == 0 and global.Paused = 1 {
 	instance_destroy(Ob_ButtonResume)
 	instance_destroy(Ob_ButtonMenu)
 	global.ShowFullscreen = 1

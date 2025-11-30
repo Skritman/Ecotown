@@ -3,7 +3,7 @@
 var vx = camera_get_view_x(view_camera[0]);
 var vy = camera_get_view_y(view_camera[0]);
 
-if global.PlayButtonPlaced = 1 {
+if global.bookOpened == 0 and global.PlayButtonPlaced = 1 {
 		instance_destroy(Ob_ButtonBack)
 		instance_destroy(Ob_ButtonCompleteTutor)
 		instance_destroy(Ob_NameOfGame)
@@ -17,7 +17,7 @@ if global.PlayButtonPlaced = 1 {
 		global.SettingsOn = 0
 		global.inKeybinds = 1
 }
-else if global.Paused = 1 {
+else if global.bookOpened == 0 and global.Paused = 1 {
 	instance_destroy(Ob_ButtonBack)
 	global.ShowFullscreen = 0
 	global.inKeybinds = 1

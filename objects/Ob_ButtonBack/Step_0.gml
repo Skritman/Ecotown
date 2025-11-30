@@ -1,7 +1,7 @@
 /// @description Вставьте описание здесь
 // Вы можете записать свой код в этом редакторе
 
-if keyboard_check_pressed(vk_escape) {
+if global.bookOpened == 0 and keyboard_check_pressed(vk_escape) {
 	var vx = camera_get_view_x(view_camera[0]);
 	var vy = camera_get_view_y(view_camera[0]);
 	
