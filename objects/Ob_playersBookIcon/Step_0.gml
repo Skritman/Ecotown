@@ -5,12 +5,12 @@ var vx = camera_get_view_x(view_camera[0]);
 var vy = camera_get_view_y(view_camera[0]);
 
 if global.PlayButtonPlaced == 1 {
-	y = vy + 550
-	x = vx + 1206
+	y = vy + 614
+	x = vx + 1050
 }
 else if global.pause == 1 {
-	y = vy + 584
-	x = vx + 1206
+	y = vy + 648
+	x = vx + 1050
 	depth = -9999999
 }
 else {

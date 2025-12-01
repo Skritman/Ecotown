@@ -17,6 +17,8 @@ if global.pause = 1 and global.ShowFullscreen = 0 {
 	instance_activate_object(Ob_langEngButton)
 	instance_activate_object(Ob_langRusButton)
 	instance_activate_object(Ob_playersBookIcon)
+	instance_activate_object(Ob_pageButtonNext)
+	instance_activate_object(Ob_pageButtonPrev)
 	instance_activate_object(Ob_controllerPlayersBook)
 	instance_activate_object(Ob_controllerLangs)
 	instance_activate_object(Ob_langDarker)

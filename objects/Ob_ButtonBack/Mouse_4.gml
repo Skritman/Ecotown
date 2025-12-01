@@ -4,9 +4,9 @@
 var vx = camera_get_view_x(view_camera[0]);
 var vy = camera_get_view_y(view_camera[0]);
 
-global.ShowFullscreen = 0
-global.SettingsOn = 0
 if global.bookOpened == 0 {
+	global.ShowFullscreen = 0
+	global.SettingsOn = 0
 	if global.PlayButtonPlaced = 1 {
 		instance_create_depth(vx + 384, vy + 224, 1, Ob_ButtonPlay)
 	
