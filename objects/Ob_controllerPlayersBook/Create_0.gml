@@ -4,5 +4,5 @@
 global.page = 0
 global.pageCooldown = 0
 global.bookOpened = 0
-global.maxPage = 3
+global.maxPage = 9
 depth = -999999999
