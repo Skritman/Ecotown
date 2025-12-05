@@ -14,20 +14,21 @@ if AllCountOfRes > 0 {
 	}
 	HowMuchMaterials = irandom_range(0, HowMuch)
 	HowMuchTrash = HowMuch - HowMuchMaterials
-
+	
 	for (var i = 0; i < HowMuch; i ++) {
-		ResArray = []
 		WhatRes = irandom_range(1, 2)
 		if (WhatRes == 1 and HowMuchTrash > 0) or (HowMuchMaterials == 0){
 			ResArray[i] = "Trash"
 			HowMuchTrash --
+			continue
 		}
 		if (WhatRes == 2 and HowMuchMaterials > 0) or (HowMuchTrash == 0) {
 			ResArray[i] = "Materials"
 			HowMuchMaterials --
+			continue
 		}
 	}
-
+	
 	AllCountOfRes -= HowMuch
 
 	alarm[1] = 20

@@ -1,4 +1,5 @@
 /// @description Insert description here
 // You can write your code in this editor
 
-CollidedObj = 0
+CollidedObj1 = noone
+CollidedObj2 = noone

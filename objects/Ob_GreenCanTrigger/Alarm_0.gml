@@ -5,7 +5,4 @@
 show_message("POSITIVE: " + string(global.counterPositiveRes))
 show_message("NEGATIVE: " + string(global.counterNegativeRes))*/
 
-if  {
-	show_message("SOSI")	
-}
 alarm[0] = 500

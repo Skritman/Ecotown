@@ -16,6 +16,6 @@ if global.TrashStarted == 1 {
 }
 
 if AllCountOfRes <= 0 and minigameActive == 1 and instance_exists(Ob_TrashRed) == false and instance_exists(Ob_ScrewGreen) == false {
-	alarm[2] = 300
+	alarm[3] = 100
 	minigameActive = 0
 }

@@ -10,6 +10,7 @@ else {
 	instance_create_depth(vx + 400 + irandom_range(0, 516), vy - 100, -999, Ob_ScrewGreen)	
 }
 
+
 if arrayInd < array_length(ResArray) - 1 {
 	arrayInd ++	
 	alarm[1] = 40
@@ -17,3 +18,4 @@ if arrayInd < array_length(ResArray) - 1 {
 else {
 	arrayInd = 0	
 }
+
