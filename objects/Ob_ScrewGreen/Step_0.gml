@@ -18,3 +18,7 @@ if !mouse_check_button(mb_left) {
 	global.screwGrabbed = 0
 	global.countGrabbed = 0
 }
+
+if grabbed == 0 {
+	y += spd	
+}
