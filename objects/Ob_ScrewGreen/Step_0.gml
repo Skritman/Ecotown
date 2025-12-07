@@ -20,5 +20,11 @@ if !mouse_check_button(mb_left) {
 }
 
 if grabbed == 0 {
-	y += spd	
+	y += spd
+	if x < vx + 380 and (y < vy + 270 or y > vy + 500) {
+		x = vx + 440	
+	}
+	if x > vx + 908 and (y < vy + 270 or y > vy + 500) {
+		x = vx + 845	
+	}
 }

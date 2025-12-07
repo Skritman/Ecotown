@@ -1,18 +1,26 @@
 /// @description Insert description here
 // You can write your code in this editor
 randomise()
+
 if AllCountOfRes > 0 {
 	arrayInd = 0
 	ResArray = []
 	
-	if AllCountOfRes > 6 {
-		HowMuch = irandom_range(3, 6)
+	if AllCountOfRes > 8 {
+		HowMuch = irandom_range(3, 8)
 	}
 	else {
 		HowMuch = AllCountOfRes	
 		AllCountOfRes = 0
 	}
-	HowMuchMaterials = irandom_range(0, HowMuch)
+	if countOfMaterials > 3 and AllCountOfRes > 8 {
+		HowMuchMaterials = irandom_range(0, 3)
+		countOfMaterials -= HowMuchMaterials
+	}
+	else {
+		HowMuchMaterials = countOfMaterials
+		countOfMaterials = 0
+	}
 	HowMuchTrash = HowMuch - HowMuchMaterials
 	
 	for (var i = 0; i < HowMuch; i ++) {

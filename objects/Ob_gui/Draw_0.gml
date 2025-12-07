@@ -35,19 +35,19 @@ else {
 }
 
 draw_sprite(Sp_iconWater, 0 ,vx + 320, vy + 14)
-draw_text(vx + 349, vy + 17, string(global.water))
+draw_text(vx + 352, vy + 17, string(global.water))
 
 draw_sprite(Sp_iconFood, 0 ,vx + 454, vy + 12)
-draw_text(vx + 487, vy + 17, string(global.food))
+draw_text(vx + 496, vy + 17, string(global.food))
 
 draw_sprite(Sp_IconTrash, 0 ,vx + 580, vy + 3)
 draw_text(vx + 617, vy + 17, string(global.junk))
 
 draw_sprite(Sp_IconMaterials, 0 ,vx + 704, vy + 11)
-draw_text(vx + 741, vy + 17, string(global.materials))
+draw_text(vx + 747, vy + 17, string(global.materials))
 
 draw_sprite(Sp_iconEnergy, 0 ,vx + 830, vy + 12)
-draw_text(vx + 851, vy + 17, string(global.energy))
+draw_text(vx + 859, vy + 17, string(global.energy))
 if global.Time = "day" {
 	draw_sprite(Sp_Sun, 0 ,vx + 1229, vy + 38)
 }

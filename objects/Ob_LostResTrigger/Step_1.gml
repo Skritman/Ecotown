@@ -18,13 +18,15 @@ for (var i = 0; i < instance_number(Ob_TrashRed); i ++) {
 	CollidedObj2 = noone
 }
 
-if CollidedObj1 != -4 and collision_rectangle(x, y, x + 552, y + 2, Ob_ScrewGreen, false, true) != noone and CollidedObj1.grabbed == 0 {
+if Ob_TrashMinigameController.timer > 0 and CollidedObj1 != -4 and collision_rectangle(x, y, x + 552, y + 2, Ob_ScrewGreen, false, true) != noone and CollidedObj1.grabbed == 0 {
 	global.counterNegativeRes ++
+	Ob_TrashMinigameController.timer -= 3
 	instance_destroy(CollidedObj1)
 	CollidedObj1 = 0
 }
-if CollidedObj2 != -4 and collision_rectangle(x, y, x + 552, y + 2, Ob_TrashRed, false, true) != noone and CollidedObj2.grabbed == 0 {
+if Ob_TrashMinigameController.timer > 0 and CollidedObj2 != -4 and collision_rectangle(x, y, x + 552, y + 2, Ob_TrashRed, false, true) != noone and CollidedObj2.grabbed == 0 {
 	global.counterNegativeRes ++
+	Ob_TrashMinigameController.timer -= 3
 	instance_destroy(CollidedObj2)
 	CollidedObj2 = 0
 }

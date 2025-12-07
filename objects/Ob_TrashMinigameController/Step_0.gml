@@ -7,6 +7,8 @@ if global.TrashStarted == 1 {
 	AllCountOfRes = irandom_range(25, 100)
 	countOfMaterials = AllCountOfRes div 5
 	countOfTrash = AllCountOfRes - countOfMaterials
+	timer = 10
+	alarm[4] = 60
 	alarm[0] = 180
 	global.TrashStarted = 0
 	minigameActive = 1
@@ -18,4 +20,8 @@ if global.TrashStarted == 1 {
 if AllCountOfRes <= 0 and minigameActive == 1 and instance_exists(Ob_TrashRed) == false and instance_exists(Ob_ScrewGreen) == false {
 	alarm[3] = 100
 	minigameActive = 0
+}
+
+if timer <= 0 {
+	alarm[5] = 1	
 }

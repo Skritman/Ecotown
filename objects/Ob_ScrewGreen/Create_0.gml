@@ -4,4 +4,4 @@ randomise()
 
 grabbed = 0
 
-spd = irandom_range(1, 6)
+spd = irandom_range(2, 8)

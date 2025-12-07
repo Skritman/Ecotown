@@ -16,7 +16,6 @@ if global.counterEnergyMinigamePlayed < 2 and global.cooldownBasement = 0 {
 	global.cooldownDoor = 1
 	global.EnterInTheBasement2 = 1
 	global.StartPerehod = 1
-	show_message(string(global.isEnergyTutorGone))
 	if global.isEnergyTutorGone == 0 {
 		Ob_tutorialController.alarm[4] = 160
 		global.isEnergyTutorGone = 1
