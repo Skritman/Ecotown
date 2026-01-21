@@ -1,8 +1,9 @@
 /// @description Вставьте описание здесь
 // Вы можете записать свой код в этом редакторе
 
-if AllCountOfRes <= 0 and instance_exists(Ob_TrashRed) == false and instance_exists(Ob_ScrewGreen) == false {
+if AllCountOfRes <= 0 and !instance_exists(Ob_TrashRed) and !instance_exists(Ob_ScrewGreen) and stopTrashMinigame == 0 {
 	alarm[2] = 10
+	stopTrashMinigame = 1
 	minigameActive = 0
 	global.materials += global.counterPositiveRes * 5
 	global.junk += global.counterNegativeRes * 5

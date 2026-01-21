@@ -191,6 +191,7 @@
     {"name":"Sp_backgroundBasement","order":2,"path":"sprites/Sp_backgroundBasement/Sp_backgroundBasement.yy",},
     {"name":"Sp_BorderForPupsik_2","order":2,"path":"sprites/Sp_BorderForPupsik_2/Sp_BorderForPupsik_2.yy",},
     {"name":"Sp_BorderForPupsik","order":1,"path":"sprites/Sp_BorderForPupsik/Sp_BorderForPupsik.yy",},
+    {"name":"Sp_broadGreen","order":9,"path":"sprites/Sp_broadGreen/Sp_broadGreen.yy",},
     {"name":"Sp_buttons_dark","order":10,"path":"sprites/Sp_buttons_dark/Sp_buttons_dark.yy",},
     {"name":"Sp_buttons","order":9,"path":"sprites/Sp_buttons/Sp_buttons.yy",},
     {"name":"Sp_ButtonTutNeed","order":22,"path":"sprites/Sp_ButtonTutNeed/Sp_ButtonTutNeed.yy",},

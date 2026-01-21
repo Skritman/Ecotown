@@ -12,15 +12,15 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"","%Name":"5ea0048b-997f-4909-bade-20e56ff9fa7f","name":"5ea0048b-997f-4909-bade-20e56ff9fa7f","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
-    {"$GMSpriteFrame":"","%Name":"27e71300-7439-431e-8631-a62347b97841","name":"27e71300-7439-431e-8631-a62347b97841","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"","%Name":"26585ab6-5a2f-4d3c-8ca0-9a08d9913cb7","name":"26585ab6-5a2f-4d3c-8ca0-9a08d9913cb7","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"","%Name":"cd87bfb0-cc80-48df-b235-82280a6300d6","name":"cd87bfb0-cc80-48df-b235-82280a6300d6","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
   "height":64,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"81d318ff-5811-4205-944e-d4a3e79a1bb5","blendMode":0,"displayName":"default","isLocked":false,"name":"81d318ff-5811-4205-944e-d4a3e79a1bb5","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"7c264379-44a4-496c-b549-471f837b184e","blendMode":0,"displayName":"default","isLocked":false,"name":"7c264379-44a4-496c-b549-471f837b184e","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"Sp_WaterMinigamePick",
   "nineSlice":null,
@@ -70,11 +70,11 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"5ea0048b-997f-4909-bade-20e56ff9fa7f","path":"sprites/Sp_WaterMinigamePick/Sp_WaterMinigamePick.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"71440c5e-331d-4d0b-a3ae-4eaaa2f292fb","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"26585ab6-5a2f-4d3c-8ca0-9a08d9913cb7","path":"sprites/Sp_WaterMinigamePick/Sp_WaterMinigamePick.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"e9e55abb-702a-40b6-a9f9-05e3002a5d15","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"27e71300-7439-431e-8631-a62347b97841","path":"sprites/Sp_WaterMinigamePick/Sp_WaterMinigamePick.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"d5d7038e-9297-4ec8-8d1e-a12428ce97ea","IsCreationKey":false,"Key":1.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"cd87bfb0-cc80-48df-b235-82280a6300d6","path":"sprites/Sp_WaterMinigamePick/Sp_WaterMinigamePick.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"8bba64f9-c7ed-497c-8a28-45b05ed2ffb6","IsCreationKey":false,"Key":1.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,

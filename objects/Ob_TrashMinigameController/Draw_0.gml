@@ -15,7 +15,7 @@ if minigameActive == 1 {
 	draw_set_font(F_bookName_2)
 
 	if global.engLang == 1 {
-		draw_text(vx + 936, vy + 16, "Seconds Left: " + string(timer))
+		draw_text_ext(vx + 936, vy + 16, "Seconds Left: " + string(timer), 50, 340)
 	}
 	else {
 		draw_text(vx + 936, vy + 16, "Секунд\nосталось: " + string(timer))

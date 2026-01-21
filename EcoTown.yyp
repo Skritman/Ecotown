@@ -229,6 +229,7 @@
     {"id":{"name":"Sp_border","path":"sprites/Sp_border/Sp_border.yy",},},
     {"id":{"name":"Sp_BorderForPupsik_2","path":"sprites/Sp_BorderForPupsik_2/Sp_BorderForPupsik_2.yy",},},
     {"id":{"name":"Sp_BorderForPupsik","path":"sprites/Sp_BorderForPupsik/Sp_BorderForPupsik.yy",},},
+    {"id":{"name":"Sp_broadGreen","path":"sprites/Sp_broadGreen/Sp_broadGreen.yy",},},
     {"id":{"name":"Sp_buttons_dark","path":"sprites/Sp_buttons_dark/Sp_buttons_dark.yy",},},
     {"id":{"name":"Sp_buttons","path":"sprites/Sp_buttons/Sp_buttons.yy",},},
     {"id":{"name":"Sp_ButtonTutNeed","path":"sprites/Sp_ButtonTutNeed/Sp_ButtonTutNeed.yy",},},

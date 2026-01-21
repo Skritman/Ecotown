@@ -12,5 +12,6 @@ AllCountOfRes = 0
 countOfMaterials = 0
 countOfTrash = 0
 minigameActive = 0
+stopTrashMinigame = 0
 
 depth = -999999999999
