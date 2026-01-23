@@ -12,7 +12,7 @@ if mouse_check_button(mb_left) and global.housePicked = 1 and
 global.materials >= 50 and global.cooldownHouses = 0 and global.allBuildingsDestroy = 0 and
 collisions_with_something_for_buildings(x, y, 45, 38, 67, 67) = true and global.airPolIsOn != 1 and global.countHousesPerDay < 2 {
 	instance_create_depth(x, y, 1, Ob_house)
-	global.materials -= 50
+	global.addMaterials -= 50
 	global.housePicked = 0
 	instance_destroy()
 }

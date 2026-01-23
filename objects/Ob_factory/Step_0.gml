@@ -18,22 +18,22 @@ if global.newDay3 = 1 and global.junk > 0 and global.energy > 0 {
 	if materials_ mod 10 <= 4 {
 		a = materials_ mod 10
 		materials_ 	-= a
-		global.materials += materials_
+		global.addMaterials += materials_
 	}
 	else {
 		a = materials_ mod 10
 		materials_ += 10 - a
-		global.materials += materials_
+		global.addMaterials += materials_
 	}
-	global.junk -= 400
-	global.energy -= 20 * global.numsOfH
+	global.addJunk -= junkForRecycling
+	global.addEnergy -= 20 * global.numsOfH
 	global.newDay3 = 0
-	if global.energy < 0 {
+	/*if global.energy < 0 {
 		global.energy = 0	
 	}
 	if global.junk < 0 {
 		global.junk = 0	
-	}
+	}*/
 }
 
 if global.normalDepth = 1 {

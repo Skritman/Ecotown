@@ -4,26 +4,24 @@
 numsOfGH2 = global.numsOfGH
 
 if global.newDay1 = 1 {
-	if global.water >= 25 {
-		while(numsOfGH2 > 0 and global.water >= 25) {
-			numsOfGH2 --
-			global.water -= 25
-			if global.energy = 0 {
-				if global.airPolIsOn == 0 {
-					global.food += 25					
-				}
-				else {
-					global.food += 15
-				}
-
+	while(numsOfGH2 > 0 and global.water >= 25) {
+		numsOfGH2 --
+		global.add_Water -= 25
+		if global.energy = 0 {
+			if global.airPolIsOn == 0 {
+				global.addFood += 25					
 			}
 			else {
-				if global.airPolIsOn == 0 {
-					global.food += 50					
-				}
-				else {
-					global.food += 30
-				}
+				global.addFood += 15
+			}
+
+		}
+		else {
+			if global.airPolIsOn == 0 {
+				global.addFood += 50					
+			}
+			else {
+				global.addFood += 30
 			}
 		}
 	}

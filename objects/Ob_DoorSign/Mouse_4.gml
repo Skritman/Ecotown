@@ -7,10 +7,10 @@ if global.cooldownDoor = 0 and global.cooldownBasement = 0 and global.doorLimit 
 	global.StartPerehodFromTheBasement = 1
 	image_index = 0
 	if global.airPolIsOn == 1 {
-		global.energy += 4 * global.Lamps_On
+		global.addEnergy += 4 * global.Lamps_On
 	}
 	else {
-		global.energy += 5 * global.Lamps_On		
+		global.addEnergy += 5 * global.Lamps_On		
 	}
 	global.Lamps_On = 0
 	global.Lamp_1 = 0

@@ -44,4 +44,5 @@ function Deactivate_objs_before_trade()
 	instance_activate_object(Ob_DefeatController)
 	instance_activate_object(Ob_StairsBasement)
 	instance_activate_object(Ob_controllerSwapTrade)
+	instance_activate_object(Ob_resAnimationController)
 }

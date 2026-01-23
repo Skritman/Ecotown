@@ -2,12 +2,11 @@
 // Вы можете записать свой код в этом редакторе
 
 
-global.water += 1000000
-global.food += 1000000
-global.materials += 100000
-global.energy += 100000
-global.people += 350
-
+global.add_Water += 100
+global.addFood += 100
+global.addMaterials += 100
+global.addEnergy += 100
+global.addJunk += 10
 
 
 

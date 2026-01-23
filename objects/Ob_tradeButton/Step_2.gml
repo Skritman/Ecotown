@@ -7,41 +7,41 @@ if (mouse_check_button_pressed(mb_left) and point_in_rectangle(mouse_x, mouse_y,
 	}
 	with (Ob_tradeMenu) {
 		switch (image_index) {
-			case 0: global.water -= global.amountOfTrade
-					global.materials += global.recieveTrade
+			case 0: global.add_Water -= global.amountOfTrade
+					global.addMaterials += global.recieveTrade
 					break;
-			case 1: global.water -= global.amountOfTrade
-					global.energy += global.recieveTrade
+			case 1: global.add_Water -= global.amountOfTrade
+					global.addEnergy += global.recieveTrade
 					break;
-			case 2: global.water -= global.amountOfTrade
-					global.food += global.recieveTrade
+			case 2: global.add_Water -= global.amountOfTrade
+					global.addFood += global.recieveTrade
 					break;
-			case 3: global.materials -= global.amountOfTrade
-					global.water += global.recieveTrade
+			case 3: global.addMaterials -= global.amountOfTrade
+					global.add_Water += global.recieveTrade
 					break;
-			case 4: global.materials -= global.amountOfTrade
-					global.energy += global.recieveTrade
+			case 4: global.addMaterials -= global.amountOfTrade
+					global.addEnergy += global.recieveTrade
 					break;
-			case 5: global.materials -= global.amountOfTrade
-					global.food += global.recieveTrade
+			case 5: global.addMaterials -= global.amountOfTrade
+					global.addFood += global.recieveTrade
 					break;
-			case 6: global.energy -= global.amountOfTrade
-					global.water += global.recieveTrade
+			case 6: global.addEnergy -= global.amountOfTrade
+					global.add_Water += global.recieveTrade
 					break;
-			case 7: global.energy -= global.amountOfTrade
-					global.materials += global.recieveTrade
+			case 7: global.addEnergy -= global.amountOfTrade
+					global.addMaterials += global.recieveTrade
 					break;
-			case 8: global.energy -= global.amountOfTrade
-					global.food += global.recieveTrade
+			case 8: global.addEnergy -= global.amountOfTrade
+					global.addFood += global.recieveTrade
 					break;
-			case 9: global.food -= global.amountOfTrade
-					global.water += global.recieveTrade
+			case 9: global.addFood -= global.amountOfTrade
+					global.add_Water += global.recieveTrade
 					break;
-			case 10: global.food -= global.amountOfTrade
-					 global.materials += global.recieveTrade
+			case 10: global.addFood -= global.amountOfTrade
+					 global.addMaterials += global.recieveTrade
 					break;
-			case 11: global.food -= global.amountOfTrade
-					 global.energy += global.recieveTrade
+			case 11: global.addFood -= global.amountOfTrade
+					 global.addEnergy += global.recieveTrade
 					break;
 		}
 	}

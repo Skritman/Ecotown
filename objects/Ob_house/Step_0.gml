@@ -5,46 +5,37 @@ numsOfH2 = global.numsOfH
 
 
 if global.newDay2 = 1 {
-	if global.water >= 25 {
-		while(numsOfH2 > 0) {
-			numsOfH2 --
-			if global.energy = 0 {
-				global.water -= 50
-			}
-			else {
-				global.water -= 25
-			}
+	while(numsOfH2 > 0) {
+		numsOfH2 --
+		if global.energy = 0 {
+			global.add_Water -= 50
 		}
-	numsOfH2 = global.numsOfH
-	}
-	if global.energy >= 25 {
-		while(numsOfH2 > 0) {
-			numsOfH2 --
-			global.energy -= 25
-		}	
+		else {
+			global.add_Water -= 25
+		}
 	}
 	numsOfH2 = global.numsOfH
-	if global.food >= 25 {
-		while(numsOfH2 > 0) {
-			numsOfH2 --
-			if global.energy = 0 {
-				global.food -= 50
-			}
-			else {
-				global.food -= 25
-			}
-		}	
-	}
+	while(numsOfH2 > 0) {
+		numsOfH2 --
+		global.addEnergy -= 25
+	}	
+	numsOfH2 = global.numsOfH
+	while(numsOfH2 > 0) {
+		numsOfH2 --
+		if global.energy = 0 {
+			global.addFood -= 50
+		}
+		else {
+			global.addFood -= 25
+		}
+	}	
 	if global.energy < 0 {
 		global.energy = 0
-	}
-	if global.water < 0 {
-		global.water = 0
 	}
 	if global.food < 0 {
 		global.food = 0
 	}
-	global.junk += 50 * global.numsOfH
+	global.addJunk += 50 * global.numsOfH
 	numsOfH2 = global.numsOfH
 	global.newDay2 = 0
 }

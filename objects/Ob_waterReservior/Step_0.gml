@@ -7,18 +7,20 @@ if global.newDay5 = 1 {
 		numsOfWR2 --
 		if global.energy = 0 {
 			if global.airPolIsOn == 0 {
-					global.water += 25					
+					global.add_Water += 25					
 			}
 			else {
-				global.water += 15
+				global.add_Water += 15
 			}
 		}
 		else {
 			if global.airPolIsOn == 0 {
-				global.water += 50					
+				global.add_Water += 50		
+				show_message(instance_find(self, 1))
+				show_message(global.add_Water)
 			}
 			else {
-				global.water += 30
+				global.add_Water += 30
 			} 
 		}
 	}
