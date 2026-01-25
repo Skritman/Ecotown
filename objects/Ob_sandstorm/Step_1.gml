@@ -3,7 +3,7 @@
 var vx = camera_get_view_x(view_camera[0]);
 var vy = camera_get_view_y(view_camera[0]);
 
-if image_index > 30.5 {
+if image_index >= 24.5 {
 	sprite_index = Sp_sandstorm
 }
 x = vx
