@@ -6,9 +6,7 @@ instance_destroy(Ob_WaterMinigameBackground)
 instance_activate_all()
 if global.airPolIsOn == 0 {
 	if global.counterWaterCought <= 2 and global.counterWaterCought > 0 {
-		show_message("SOSOSOSO")
 		global.add_Water += 10
-		show_message(global.add_Water)
 	}
 
 	if global.counterWaterCought >= 3 and global.counterWaterCought <= 4 {

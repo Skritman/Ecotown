@@ -15,9 +15,7 @@ if global.newDay5 = 1 {
 		}
 		else {
 			if global.airPolIsOn == 0 {
-				global.add_Water += 50		
-				show_message(instance_find(self, 1))
-				show_message(global.add_Water)
+				global.add_Water += 50
 			}
 			else {
 				global.add_Water += 30
