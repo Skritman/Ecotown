@@ -1,2 +1,2 @@
 # Ecotown
- Just my project
+ This project is a game that aims to develop environmental literacy among students. The game has 3 mini-games, 5 types of resources, 5 buildings, random events, a resource exchange market, a player's book and other interesting mechanics. Environmental literacy training takes place in a playful way through the rational allocation of available and accumulated resources, as well as through the passage of mini-games.
